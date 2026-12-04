@@ -1,0 +1,2630 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#1a140f">
+  <title>Undangan Pernikahan Anang &amp; Septi</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preload" as="image" href="cover.jpg">
+  <link rel="preload" as="image" href="Pria.jpg">
+  <link rel="preload" as="image" href="Wanita.jpg">
+  <link rel="preload" as="image" href="fotoclose.jpg">
+  <link rel="preload" as="video" href="bg.mp4" type="video/mp4">
+  <link href="https://fonts.googleapis.com/css2?family=Alice&family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --black: #17130f;
+      --gold: #c5a46d;
+      --cream: #f5efe4;
+      --mobile-canvas-max-width: 460px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html {
+      font-size: 16px;
+      scroll-behavior: smooth;
+      scroll-padding-top: 20px;
+      width: 100%;
+      max-width: 100%;
+      min-height: 100%;
+      overflow-x: hidden;
+      background: #1a140f;
+    }
+
+    body {
+      background: #1a140f;
+      color: var(--cream);
+      font-family: Montserrat, sans-serif;
+      font-size: 16px;
+      line-height: 1.7;
+      width: 100%;
+      max-width: 100%;
+      min-height: 100%;
+      overflow-x: hidden;
+    }
+
+    body.no-scroll { overflow: hidden; }
+    button, input, textarea, select { font: inherit; }
+    button { cursor: pointer; }
+    a { color: inherit; text-decoration: none; }
+    img, video { display: block; max-width: 100%; }
+    img { -webkit-user-drag: none; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
+
+    /* ==========================================================================
+       KEYFRAMES ANIMASI IKONIK BERGERAK AKTIF
+       ========================================================================== */
+    @keyframes iconBobFloat {
+      0%, 100% { transform: translate3d(0, 0, 0) scale(1); }
+      50% { transform: translate3d(0, -5px, 0) scale(1.1); }
+    }
+    @keyframes iconSwayGentle {
+      0%, 100% { transform: rotate(-9deg) scale(1); }
+      50% { transform: rotate(10deg) scale(1.12); }
+    }
+    @keyframes iconPulseSparkle {
+      0%, 100% { transform: scale(0.96) rotate(-5deg); opacity: 0.85; }
+      50% { transform: scale(1.26) rotate(12deg); opacity: 1; }
+    }
+    @keyframes iconBouncePin {
+      0%, 100% { transform: translate3d(0, 0, 0) scale(1); }
+      35% { transform: translate3d(0, -5px, 0) scale(1.1); }
+      65% { transform: translate3d(0, -1px, 0) scale(1.03); }
+    }
+    @keyframes iconCardTilt {
+      0%, 100% {
+        transform: translate3d(0, 0, 0) rotate(-6deg) scale(1);
+        box-shadow: 0 4px 12px rgba(197, 164, 109, 0.2);
+      }
+      50% {
+        transform: translate3d(0, -5px, 0) rotate(7deg) scale(1.12);
+        box-shadow: 0 8px 20px rgba(246, 223, 170, 0.42);
+      }
+    }
+    @keyframes bankShineSweep {
+      0%, 60% { left: -120%; }
+      100% { left: 160%; }
+    }
+    @keyframes shimmerLoading {
+      0% { background-position: -200% 0; }
+      100% { background-position: 200% 0; }
+    }
+    @keyframes floatCharmUp {
+      0% { transform: translate3d(0, 0, 0) rotate(0deg) scale(.85); opacity: 0; }
+      14% { opacity: .62; }
+      50% { transform: translate3d(var(--drift-x, 14px), -50dvh, 0) rotate(12deg) scale(1); opacity: .5; }
+      86% { opacity: .32; }
+      100% { transform: translate3d(calc(var(--drift-x, 14px) * -0.65), -108dvh, 0) rotate(-14deg) scale(.92); opacity: 0; }
+    }
+    @keyframes gentleFloatBadge {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-4px); }
+    }
+    @keyframes heartPulseSoft {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.25); }
+    }
+    @keyframes btnShimmer {
+      0%, 68% { left: -120%; }
+      100% { left: 150%; }
+    }
+    @keyframes coverKenBurns {
+      0% { transform: scale(1) translate3d(0, 0, 0); }
+      100% { transform: scale(1.05) translate3d(0, -1.2%, 0); }
+    }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    @keyframes blinkCaret {
+      0%, 49% { opacity: 1; }
+      50%, 100% { opacity: 0; }
+    }
+
+    .serif { font-family: 'Cormorant Garamond', serif; }
+    .gold { color: var(--gold); }
+    .eyebrow { color: var(--gold); font-size: .57rem; letter-spacing: .19em; text-transform: uppercase; line-height: 1.45; }
+
+    .section {
+      padding: 62px 17px;
+      text-align: center;
+      position: relative;
+      isolation: isolate;
+      overflow: hidden;
+    }
+
+    .section-inner {
+      width: min(100%, 950px);
+      margin: 0 auto;
+      position: relative;
+      z-index: 1;
+      text-shadow: 0 2px 5px rgba(0, 0, 0, .95);
+    }
+
+    .section-title {
+      font-family: 'Cormorant Garamond', serif;
+      font-size: clamp(1.65rem, 7.2vw, 2.15rem);
+      font-weight: 500;
+      line-height: 1.12;
+      letter-spacing: .005em;
+      margin: 9px auto 14px;
+      max-width: 100%;
+      overflow-wrap: anywhere;
+    }
+
+    .section-title::before {
+      display: inline-block;
+      font-size: .78em;
+      margin-right: 7px;
+      vertical-align: .04em;
+      transform-origin: center center;
+      will-change: transform;
+    }
+
+    #quote .section-title::before { content: '🤲'; animation: iconBobFloat 2.5s ease-in-out infinite; }
+    #couple .section-title::before { content: '🤍'; animation: heartPulseSoft 2.2s ease-in-out infinite; }
+    #story .section-title::before { content: '💞'; animation: heartPulseSoft 2.0s ease-in-out infinite; }
+    #gallery .section-title::before { content: '📸'; animation: iconSwayGentle 2.4s ease-in-out infinite; }
+    #events .section-title::before { content: '🗓️'; animation: iconBobFloat 2.2s ease-in-out infinite; }
+    #rsvp .section-title::before { content: '✉️'; animation: iconBobFloat 2.4s ease-in-out infinite; }
+    #gift .section-title::before { content: '🎁'; animation: iconBobFloat 2.1s ease-in-out infinite; }
+    #wishes .section-title::before { content: '💌'; animation: iconSwayGentle 2.3s ease-in-out infinite; }
+
+    .section-desc { max-width: 100%; margin: 0 auto; color: #d1c4b2; font-size: .76rem; line-height: 1.7; }
+
+    .ornament {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      margin: 14px auto;
+      font-size: .95rem;
+      color: var(--gold);
+    }
+    .ornament-symbol {
+      display: inline-block;
+      transform-origin: center center;
+      will-change: transform, opacity;
+      animation: iconPulseSparkle 2.4s ease-in-out infinite;
+    }
+    .ornament::before, .ornament::after {
+      content: '';
+      display: block;
+      width: 34px;
+      height: 1px;
+      background: var(--gold);
+      opacity: .65;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      border: 1px solid var(--gold);
+      padding: 12px 20px;
+      background: var(--gold);
+      color: #20180f;
+      font-size: .7rem;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+      transition: transform .24s cubic-bezier(.22, 1, .36, 1), background .24s ease, color .24s ease, box-shadow .24s ease;
+    }
+    .btn:hover { background: transparent; color: var(--gold); transform: translateY(-2px); box-shadow: 0 8px 22px rgba(197, 164, 109, .2); }
+    .btn:active, .copy-btn:active, .music-toggle:active, .back-top:active, .gallery-item:active { transform: scale(.95); }
+    .btn::before {
+      content: '✦';
+      display: inline-block;
+      margin-right: 4px;
+      transform-origin: center center;
+      will-change: transform, opacity;
+      animation: iconPulseSparkle 2.1s ease-in-out infinite;
+    }
+    .btn-outline { background: transparent; color: var(--gold); }
+    .btn-outline:hover { background: var(--gold); color: var(--black); }
+
+    /* Ambient floating charms */
+    #ambientLoveStars {
+      position: fixed;
+      inset: 0;
+      margin: 0 auto;
+      width: 100%;
+      max-width: var(--mobile-canvas-max-width);
+      height: 100dvh;
+      pointer-events: none;
+      z-index: 2400;
+      overflow: hidden;
+    }
+    .floating-charm {
+      position: absolute;
+      bottom: -36px;
+      color: rgba(246, 223, 170, .42);
+      text-shadow: 0 0 10px rgba(197, 164, 109, .28);
+      will-change: transform, opacity;
+      animation: floatCharmUp linear infinite;
+      user-select: none;
+    }
+    .floating-charm.is-heart { color: rgba(247, 184, 174, .4); }
+
+    /* Full-screen 9:16 Cover */
+    #cover {
+      position: fixed;
+      inset: 0;
+      margin: auto;
+      width: min(100vw, calc(100dvh * 9 / 16), var(--mobile-canvas-max-width));
+      height: 100dvh;
+      max-height: 100dvh;
+      z-index: 1000;
+      display: grid;
+      place-items: center;
+      overflow: hidden;
+      opacity: 1;
+      visibility: visible;
+      background: radial-gradient(circle at 50% 28%, #3c2b1c 0%, #221912 62%, #17120d 100%);
+      transition: opacity .38s cubic-bezier(.22, 1, .36, 1), transform .45s cubic-bezier(.22, 1, .36, 1), filter .38s ease, visibility .38s ease;
+    }
+    #cover::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      z-index: 1;
+      pointer-events: none;
+      background: linear-gradient(180deg, rgba(20, 15, 11, .36) 0%, rgba(20, 15, 11, .08) 48%, rgba(20, 15, 11, .52) 100%);
+    }
+    #cover.opening-anim {
+      opacity: 0;
+      transform: scale(1.04) translateY(-10px);
+      filter: blur(2px);
+      pointer-events: none;
+    }
+    #cover.closed { opacity: 0; visibility: hidden; pointer-events: none; }
+
+    #cover .cover-photo {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center center;
+      background: transparent;
+      z-index: 0;
+      animation: coverKenBurns 14s ease-in-out infinite alternate;
+      transition: opacity .35s ease;
+    }
+    #cover .cover-photo.is-error { opacity: 0; }
+
+    #cover .cover-frame {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      height: 100%;
+      padding: max(24px, env(safe-area-inset-top) + 18px) 18px 6%;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      text-align: center;
+      text-shadow: 0 2px 12px rgba(0, 0, 0, .95);
+    }
+
+    .cover-top-brand {
+      display: inline-flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 4px;
+      padding: 8px 18px 9px;
+      border: 1px solid rgba(243, 217, 160, .55);
+      border-radius: 999px;
+      background: rgba(24, 18, 13, .68);
+      animation: gentleFloatBadge 3.8s ease-in-out infinite;
+    }
+    .cover-brand-eyebrow { font-family: Montserrat, sans-serif; font-size: .48rem; letter-spacing: .26em; text-transform: uppercase; color: #e6d6bc; opacity: .92; line-height: 1.1; }
+    .cover-brand-mark { font-family: 'Cormorant Garamond', serif; font-size: 1.35rem; font-weight: 700; letter-spacing: .18em; color: #f6dfaa; line-height: 1.05; display: inline-flex; align-items: center; gap: 6px; }
+    .cover-brand-heart { display: inline-block; font-size: .82rem; color: #f4b8ae; animation: heartPulseSoft 2.2s ease-in-out infinite; }
+
+    .cover-frame .guest-label, .cover-frame .open-btn { font-family: 'Alice', serif; text-shadow: 0 2px 12px #000; }
+    #cover .guest-label { color: #e8dccb; font-size: .70rem; line-height: 1.35; margin: 0 0 13px; }
+    #cover #guestName { display: block; margin-top: 4px; color: var(--gold); font-family: 'Cormorant Garamond', serif; font-size: 1.12rem; line-height: 1.2; overflow-wrap: anywhere; }
+    #cover .guest-apology { display: block; margin-top: 5px; color: #dfd2c0; font-family: 'Alice', serif; font-size: .54rem; line-height: 1.35; letter-spacing: .01em; opacity: .94; }
+
+    .open-btn {
+      position: relative;
+      overflow: hidden;
+      border: 1px solid rgba(255, 230, 180, .95);
+      border-radius: 999px;
+      min-height: 42px;
+      padding: 10px 18px;
+      background: linear-gradient(135deg, #f6dfaa, #c5a46d 48%, #f3d9a0);
+      color: #21170d;
+      font-weight: 600;
+      font-size: .66rem;
+      letter-spacing: .04em;
+      line-height: 1.2;
+      box-shadow: 0 0 0 4px rgba(197, 164, 109, .14), 0 8px 24px rgba(0, 0, 0, .45);
+      transition: transform .25s ease, box-shadow .25s ease;
+    }
+    .open-btn::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -120%;
+      width: 70%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(255, 255, 255, .55), transparent);
+      transform: skewX(-20deg);
+      animation: btnShimmer 3.6s ease-in-out infinite;
+    }
+
+    /* Main container */
+    main { display: none; }
+    main.visible { display: block; }
+
+    #mainContent {
+      position: relative;
+      width: min(100vw, calc(100dvh * 9 / 16), var(--mobile-canvas-max-width));
+      margin-left: auto;
+      margin-right: auto;
+      min-height: 100dvh;
+      overflow-x: hidden;
+      background: radial-gradient(circle at 50% 18%, #2a2017 0%, #1a140f 65%, #14100c 100%);
+      box-shadow: 0 0 50px rgba(0, 0, 0, .75);
+      opacity: 0;
+      transform: translateY(14px) scale(.992);
+      transition: opacity .42s cubic-bezier(.22, 1, .36, 1), transform .48s cubic-bezier(.22, 1, .36, 1);
+    }
+    #mainContent.visible.reveal-active { opacity: 1; transform: none; }
+    #mainContent::-webkit-scrollbar { width: 4px; }
+    #mainContent::-webkit-scrollbar-thumb { background: rgba(197, 164, 109, .45); border-radius: 99px; }
+
+    #mainContent > .hero {
+      position: relative;
+      z-index: 2;
+      width: 100%;
+      height: 100dvh;
+      min-height: 100dvh;
+      overflow: hidden;
+      background: radial-gradient(circle at 50% 35%, #2e2318 0%, #17120d 100%);
+      padding: 0;
+      margin: 0;
+      line-height: 0;
+    }
+
+    #mainContent > .hero .hero-video {
+      display: block;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center center;
+      opacity: .92;
+      background: transparent;
+      transform: translateZ(0);
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+    }
+
+    /* Video bg.mp4 transparan/lembut tanpa kedipan hitam */
+    #mainContent .shared-section-video-bg {
+      position: fixed;
+      top: 0;
+      left: 50%;
+      transform: translate3d(-50%, 0, 0);
+      margin: 0;
+      width: min(100vw, calc(100dvh * 9 / 16), var(--mobile-canvas-max-width));
+      height: 100dvh;
+      object-fit: cover;
+      object-position: center center;
+      opacity: .36;
+      background: transparent;
+      z-index: 0;
+      pointer-events: none;
+      backface-visibility: hidden;
+      -webkit-backface-visibility: hidden;
+      will-change: transform;
+    }
+
+    #mainContent > .section:not(.hero), #mainContent > .closing, #mainContent > footer {
+      position: relative;
+      z-index: 1;
+      background: transparent;
+    }
+
+    #mainContent > .section:not(.hero)::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: rgba(15, 12, 10, .48);
+      z-index: 0;
+      pointer-events: none;
+    }
+
+    #rsvp { background: var(--rsvp-bg-image) center center / cover no-repeat; }
+    #rsvp::before { background: rgba(15, 12, 10, .56); }
+
+    .reveal-item {
+      opacity: 0;
+      transform: translateY(16px);
+      transition: opacity .42s cubic-bezier(.22, 1, .36, 1), transform .45s cubic-bezier(.22, 1, .36, 1);
+    }
+    .reveal-item.is-shown { opacity: 1; transform: translateY(0); }
+
+    img.lazy-media-loading:not(.portrait) {
+      background: linear-gradient(90deg, rgba(197, 164, 109, .08) 25%, rgba(246, 223, 170, .18) 50%, rgba(197, 164, 109, .08) 75%);
+      background-size: 200% 100%;
+      animation: shimmerLoading 1.6s linear infinite;
+    }
+    img.lazy-media-ready:not(.portrait) { animation: none; }
+    img.is-error { display: none; }
+
+    /* Quote */
+    .quote-iconic-badge {
+      display: inline-block;
+      font-size: 1.45rem;
+      margin-bottom: 4px;
+      transform-origin: center center;
+      will-change: transform;
+      animation: iconBobFloat 2.4s ease-in-out infinite;
+    }
+    #quote .arabic-verse {
+      font-family: serif;
+      font-size: clamp(1.15rem, 5.2vw, 1.55rem);
+      line-height: 2;
+      color: var(--cream);
+      text-shadow: 0 2px 10px #000;
+      margin: 18px auto;
+      max-width: 100%;
+      text-align: center;
+    }
+    .quote { font-family: 'Cormorant Garamond', serif; font-size: clamp(1.12rem, 4.5vw, 1.35rem); font-style: italic; line-height: 1.65; }
+    #quote p:not(.arabic-verse) { font-size: .78rem; line-height: 1.8; }
+
+    /* Couple (tanpa mengkilap & tanpa kotak/bayangan pada foto Pria & Wanita) */
+    #couple .section-title { font-size: clamp(1.35rem, 6.1vw, 1.8rem); line-height: 1.22; }
+    .couple-grid { display: flex; flex-direction: column; align-items: center; gap: 12px; margin-top: 28px; }
+    .couple-card {
+      width: 100%;
+      padding: 20px 14px;
+      text-align: center;
+      background: transparent;
+      border: 0;
+      box-shadow: none;
+    }
+    .portrait {
+      width: min(72%, 245px);
+      aspect-ratio: 3/4;
+      object-fit: contain;
+      object-position: center center;
+      margin: 0 auto 18px;
+      background: transparent !important;
+      border: 0 !important;
+      box-shadow: none !important;
+      filter: none !important;
+      animation: none !important;
+    }
+    .couple-full-name { display: block; font-family: Montserrat, sans-serif; font-size: clamp(1.05rem, 3.8vw, 1.3rem); font-weight: 700; color: var(--cream); line-height: 1.45; margin: 0 0 6px; }
+    .couple-name { font-family: 'Great Vibes', cursive; font-size: clamp(2.7rem, 8vw, 4rem); font-weight: 400; color: var(--gold); line-height: 1.2; margin: 4px 0 10px; }
+    .couple-info { color: #cfc1ae; font-size: .8rem; margin-top: 8px; line-height: 1.85; white-space: pre-line; }
+    .couple-joiner {
+      display: inline-block;
+      text-align: center;
+      color: var(--gold);
+      font-family: 'Great Vibes', cursive;
+      font-size: clamp(2.5rem, 8vw, 3.5rem);
+      line-height: 1;
+      margin: 0 auto;
+      transform-origin: center center;
+      will-change: transform;
+      animation: heartPulseSoft 2.3s ease-in-out infinite;
+    }
+
+    /* Story & gallery */
+    #story .story-grid {
+      display: flex;
+      flex-wrap: nowrap;
+      gap: 14px;
+      width: 100%;
+      max-width: 100%;
+      overflow-x: auto;
+      overflow-y: hidden;
+      padding: 8px 2px 18px;
+      margin: 28px auto 0;
+      scroll-snap-type: x mandatory;
+      scroll-behavior: smooth;
+      -webkit-overflow-scrolling: touch;
+      overscroll-behavior-x: contain;
+      touch-action: pan-x pan-y;
+      scrollbar-width: thin;
+      scrollbar-color: rgba(197, 164, 109, .75) rgba(197, 164, 109, .12);
+    }
+    #story .story-card {
+      display: block;
+      flex: 0 0 82%;
+      width: 82%;
+      min-width: 0;
+      scroll-snap-align: center;
+      scroll-snap-stop: always;
+      padding: 0;
+      background: transparent;
+      border: 0;
+      overflow: hidden;
+    }
+    #story .story-card img {
+      display: block;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 4/5;
+      object-fit: cover;
+      border: 1px solid rgba(197, 164, 109, .6);
+      border-radius: 2px;
+      cursor: zoom-in;
+      transition: transform .3s;
+    }
+    #story .story-card img:hover { transform: scale(1.02); }
+    .story-long-text { max-width: 760px; margin: 24px auto 0; color: #e0d5c5; font-family: 'Cormorant Garamond', serif; font-size: clamp(1.05rem, 3vw, 1.25rem); line-height: 1.85; text-align: center; }
+
+    .gallery-carousel-wrap { position: relative; margin-top: 24px; }
+    #gallery #galleryGrid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 10px; width: 100%; margin: 0 auto; }
+    #gallery #galleryGrid .gallery-item {
+      display: block;
+      width: 100%;
+      min-width: 0;
+      padding: 0;
+      border: 1px solid rgba(197, 164, 109, .45);
+      background: #211b15;
+      overflow: hidden;
+      border-radius: 2px;
+    }
+    #gallery #galleryGrid .gallery-item[hidden] { display: none; }
+    #gallery #galleryGrid .gallery-item img { width: 100%; aspect-ratio: 3/4; object-fit: cover; transition: transform .35s; }
+    .gallery-item:hover img { transform: scale(1.04); }
+    .gallery-actions-row { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; margin-top: 18px; }
+    #story .story-grid::-webkit-scrollbar { height: 5px; }
+    #story .story-grid::-webkit-scrollbar-track { background: rgba(197, 164, 109, .12); }
+    #story .story-grid::-webkit-scrollbar-thumb { background: rgba(197, 164, 109, .75); border-radius: 9px; }
+
+    /* Lightbox */
+    .lightbox { position: fixed; z-index: 2600; inset: 0; display: none; place-items: center; background: rgba(0, 0, 0, .94); padding: 20px; }
+    .lightbox.active { display: grid; }
+    .lightbox img { max-width: min(95vw, 900px); max-height: 82vh; object-fit: contain; }
+    .lightbox-close { position: absolute; top: 18px; right: 22px; color: white; background: transparent; border: 0; font-size: 2rem; }
+    .lightbox-nav {
+      position: absolute;
+      top: 50%;
+      transform: translateY(-50%);
+      z-index: 3;
+      width: 42px;
+      height: 42px;
+      border-radius: 50%;
+      border: 1px solid rgba(197, 164, 109, .75);
+      background: rgba(23, 19, 15, .85);
+      color: var(--gold);
+      font-size: 1.6rem;
+      line-height: 1;
+      display: grid;
+      place-items: center;
+    }
+    .lightbox-nav:hover { background: var(--gold); color: var(--black); }
+    .lightbox-nav.prev { left: 14px; }
+    .lightbox-nav.next { right: 14px; }
+
+    /* Events & countdown + Moving Icons */
+    .countdown-date-banner { margin: 18px auto 4px; font-family: 'Cormorant Garamond', serif; font-size: clamp(1.38rem, 5.5vw, 1.8rem); font-weight: 700; color: #fff5df; letter-spacing: .05em; text-shadow: 0 2px 12px rgba(197, 164, 109, .45); }
+    .event-grid { display: flex; flex-direction: column; gap: 16px; margin-top: 24px; }
+    .event-card {
+      padding: 24px 16px;
+      border: 1px solid rgba(197, 164, 109, .55);
+      background: rgba(15, 12, 10, .68);
+      backdrop-filter: blur(4px);
+      -webkit-backdrop-filter: blur(4px);
+      transition: transform .22s ease;
+    }
+    .event-card:hover, .bank-card:hover { transform: translateY(-2px); }
+    .event-card h3 { font-family: 'Cormorant Garamond', serif; color: var(--gold); font-size: 1.85rem; margin-bottom: 12px; }
+    .event-card h3::before {
+      content: '✧';
+      display: inline-block;
+      margin-right: 6px;
+      transform-origin: center center;
+      will-change: transform, opacity;
+      animation: iconPulseSparkle 2.1s ease-in-out infinite;
+    }
+    .event-date { font-family: 'Cormorant Garamond', serif; font-size: 1.25rem; margin: 10px 0; }
+    .event-date.date-bold { font-weight: 700; color: #fff6e5; }
+    .event-date.ngunduh-date-highlight { font-size: 1.48rem; font-weight: 700; color: #ffe8b3; letter-spacing: .02em; }
+    .event-card .event-date::before {
+      content: '🗓️';
+      display: inline-block;
+      margin-right: 6px;
+      transform-origin: center center;
+      will-change: transform;
+      animation: iconBobFloat 2.2s ease-in-out infinite;
+    }
+    .event-card p { color: #d1c4b2; font-size: .8rem; margin: 5px 0; }
+    #akadVenue::before, #resepsiVenue::before, #ngunduhVenue::before {
+      content: '📍';
+      display: inline-block;
+      margin-right: 5px;
+      transform-origin: center bottom;
+      will-change: transform;
+      animation: iconBouncePin 2.0s ease-in-out infinite;
+    }
+    #akadAddress::before, #resepsiAddress::before, #ngunduhAddress::before {
+      content: '🗺️';
+      display: inline-block;
+      margin-right: 5px;
+      transform-origin: center center;
+      will-change: transform;
+      animation: iconSwayGentle 2.5s ease-in-out infinite;
+    }
+    #akadMap::before, #resepsiMap::before, #ngunduhMap::before {
+      content: '📍';
+      display: inline-block;
+      margin-right: 5px;
+      transform-origin: center bottom;
+      will-change: transform;
+      animation: iconBouncePin 1.9s ease-in-out infinite;
+    }
+    .countdown { display: flex; justify-content: center; gap: 7px; margin: 12px 0 22px; }
+    .countdown-box { flex: 1 1 0; min-width: 52px; padding: 10px 5px; border: 1px solid rgba(197, 164, 109, .55); background: rgba(23, 19, 15, .45); }
+    .countdown-number { display: block; color: var(--gold); font-family: 'Cormorant Garamond', serif; font-size: 1.45rem; line-height: 1.2; }
+    .countdown-label { font-size: .52rem; letter-spacing: .06em; text-transform: uppercase; }
+    .event-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 9px; margin-top: 18px; }
+    .event-actions .btn { width: 100%; }
+
+    /* Forms, RSVP, Gift & Wishes */
+    .rsvp-form { max-width: 620px; margin: 28px auto 0; text-align: left; }
+    .form-group { margin-bottom: 16px; }
+    .form-group label { display: block; color: var(--gold); font-size: .7rem; margin-bottom: 6px; }
+    .form-control { width: 100%; padding: 12px 13px; background: rgba(33, 27, 21, .92); color: var(--cream); border: 1px solid rgba(197, 164, 109, .5); border-radius: 0; outline: none; font-size: .85rem; }
+    .form-control:focus { border-color: var(--gold); }
+    textarea.form-control { min-height: 110px; resize: vertical; }
+    .rsvp-form .btn { width: 100%; }
+    .form-status { min-height: 22px; margin-top: 10px; color: var(--gold); font-size: .78rem; }
+
+    /* Auto-type RSVP preview box */
+    .rsvp-autotype-box {
+      margin-top: 14px;
+      padding: 12px 14px;
+      border: 1px dashed rgba(246, 223, 170, .55);
+      border-radius: 6px;
+      background: rgba(18, 14, 11, .78);
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.05rem;
+      line-height: 1.5;
+      color: #f6dfaa;
+      min-height: 46px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .rsvp-autotype-prefix {
+      font-family: Montserrat, sans-serif;
+      font-size: .58rem;
+      letter-spacing: .14em;
+      text-transform: uppercase;
+      color: var(--gold);
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    .rsvp-autotype-text {
+      color: #fff6e5;
+      overflow-wrap: anywhere;
+    }
+    .rsvp-autotype-caret {
+      display: inline-block;
+      width: 2px;
+      height: 1.05em;
+      background: #f6dfaa;
+      animation: blinkCaret .9s infinite;
+      flex-shrink: 0;
+    }
+
+    #rsvpForm button[type=submit]::before {
+      content: '💌';
+      display: inline-block;
+      margin-right: 5px;
+      will-change: transform;
+      animation: iconSwayGentle 2.2s ease-in-out infinite;
+    }
+    #wishForm button[type=submit]::before {
+      content: '💐';
+      display: inline-block;
+      margin-right: 5px;
+      will-change: transform;
+      animation: iconBobFloat 2.2s ease-in-out infinite;
+    }
+
+    /* Bank Cards dengan Ikonik Bergerak */
+    #bankGrid { display: grid; grid-template-columns: minmax(0, 1fr); width: 100%; gap: 13px; margin-top: 25px; }
+    #bankGrid .bank-card {
+      position: relative;
+      overflow: hidden;
+      width: 100%;
+      min-width: 0;
+      border: 1px solid rgba(197, 164, 109, .55);
+      padding: 20px 16px;
+      background: linear-gradient(145deg, rgba(15, 12, 10, .72), rgba(26, 20, 15, .64));
+      backdrop-filter: blur(4px);
+      -webkit-backdrop-filter: blur(4px);
+      text-align: center;
+      transition: transform .22s ease, border-color .22s ease;
+    }
+    #bankGrid .bank-card::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: -120%;
+      width: 55%;
+      height: 100%;
+      background: linear-gradient(90deg, transparent, rgba(246, 223, 170, .14), transparent);
+      transform: skewX(-22deg);
+      pointer-events: none;
+      animation: bankShineSweep 4.5s ease-in-out infinite;
+    }
+    #bankGrid .bank-card:nth-child(2)::after { animation-delay: 1.2s; }
+    #bankGrid .bank-card:nth-child(3)::after { animation-delay: 2.4s; }
+    #bankGrid .bank-card:hover { border-color: var(--gold); }
+
+    .bank-card-iconic {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 46px;
+      height: 46px;
+      margin: 0 auto 10px;
+      border-radius: 50%;
+      border: 1px solid rgba(246, 223, 170, .65);
+      background: radial-gradient(circle at 30% 30%, rgba(246, 223, 170, .3), rgba(23, 19, 15, .78));
+      font-size: 1.35rem;
+      transform-origin: center center;
+      will-change: transform, box-shadow;
+      animation: iconCardTilt 2.3s ease-in-out infinite;
+    }
+    #bankGrid .bank-card:nth-child(2) .bank-card-iconic { animation-delay: 0.45s; }
+    #bankGrid .bank-card:nth-child(3) .bank-card-iconic { animation-delay: 0.9s; }
+
+    #bankGrid .bank-card h3 { font-family: 'Cormorant Garamond', serif; color: var(--gold); font-size: 1.45rem; line-height: 1.25; }
+    #bankGrid .bank-card h3::before {
+      content: '✦';
+      display: inline-block;
+      margin-right: 5px;
+      font-size: .85em;
+      transform-origin: center center;
+      will-change: transform, opacity;
+      animation: iconPulseSparkle 2.2s ease-in-out infinite;
+    }
+    #bankGrid .bank-card p { font-size: .78rem; line-height: 1.55; overflow-wrap: anywhere; margin: 6px 0; }
+
+    .copy-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      margin-top: 10px;
+      padding: 9px 14px;
+      border: 1px solid var(--gold);
+      background: transparent;
+      color: var(--gold);
+      font-size: .66rem;
+      letter-spacing: .08em;
+      transition: .22s;
+    }
+    .copy-btn::before {
+      content: '📋';
+      display: inline-block;
+      will-change: transform;
+      animation: iconBobFloat 2.2s ease-in-out infinite;
+    }
+    .copy-btn:hover { background: var(--gold); color: var(--black); }
+    #copyAddress::before {
+      content: '🎁';
+      display: inline-block;
+      will-change: transform;
+      animation: iconBobFloat 2.1s ease-in-out infinite;
+    }
+    #gift .gift-address h3::before {
+      content: '🎁';
+      display: inline-block;
+      margin-right: 6px;
+      will-change: transform;
+      animation: iconBobFloat 2.2s ease-in-out infinite;
+    }
+    .gift-address {
+      max-width: 620px;
+      margin: 24px auto 0;
+      padding: 20px 15px;
+      border: 1px solid rgba(197, 164, 109, .5);
+      background: rgba(15, 12, 10, .68);
+      backdrop-filter: blur(4px);
+      -webkit-backdrop-filter: blur(4px);
+    }
+    .gift-address h3 { font-size: 1.45rem; text-shadow: 0 2px 8px rgba(0, 0, 0, .95); }
+    .gift-address p { font-size: .78rem; line-height: 1.65; text-shadow: 0 2px 8px rgba(0, 0, 0, .95); }
+
+    /* Wishes slideshow */
+    .wishes-slideshow-box { position: relative; margin-top: 20px; overflow: hidden; }
+    .wishes-slideshow-track {
+      display: flex;
+      flex-wrap: nowrap;
+      gap: 12px;
+      overflow-x: auto;
+      overflow-y: hidden;
+      scroll-snap-type: x mandatory;
+      -webkit-overflow-scrolling: touch;
+      overscroll-behavior-x: contain;
+      touch-action: pan-x pan-y;
+      padding: 4px 2px 10px;
+      scrollbar-width: thin;
+      scrollbar-color: rgba(197, 164, 109, .65) rgba(197, 164, 109, .12);
+    }
+    .wishes-slideshow-track::-webkit-scrollbar { height: 4px; }
+    .wishes-slideshow-track::-webkit-scrollbar-thumb { background: rgba(197, 164, 109, .7); border-radius: 8px; }
+    .wishes-slideshow-track .wish-item {
+      flex: 0 0 86%;
+      width: 86%;
+      scroll-snap-align: center;
+      scroll-snap-stop: always;
+      margin-top: 0;
+      will-change: transform, opacity;
+      transition: transform .24s cubic-bezier(.22, 1, .36, 1), opacity .24s ease;
+    }
+    .wishes-slideshow-track.sliding-left .wish-item { transform: translateX(-8px) scale(.992); }
+    .wishes-list { display: none; gap: 11px; margin-top: 16px; text-align: left; }
+    .wishes-list.show-all { display: grid; }
+    .wish-item {
+      position: relative;
+      border-left: 2px solid var(--gold);
+      background: rgba(24, 19, 15, .78);
+      backdrop-filter: blur(3px);
+      -webkit-backdrop-filter: blur(3px);
+      padding: 14px 16px;
+      text-align: left;
+    }
+    .wish-header-row { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
+    .wish-item strong { color: var(--gold); font-family: 'Cormorant Garamond', serif; font-size: 1.25rem; }
+    .wish-time { font-size: .65rem; color: #b9aa96; letter-spacing: .04em; white-space: nowrap; }
+    .wish-item p { font-size: .78rem; color: #d1c4b2; overflow-wrap: anywhere; margin-top: 4px; }
+    .wishes-nav-controls { display: flex; align-items: center; justify-content: center; gap: 12px; margin-top: 8px; }
+    .wishes-slide-btn {
+      width: 34px;
+      height: 34px;
+      border-radius: 50%;
+      border: 1px solid rgba(197, 164, 109, .7);
+      background: rgba(33, 27, 21, .9);
+      color: var(--gold);
+      font-size: 1.15rem;
+      line-height: 1;
+      display: grid;
+      place-items: center;
+      transition: .18s;
+    }
+    .wishes-slide-btn:hover { background: var(--gold); color: var(--black); }
+    #showAllWishes { margin-top: 14px; }
+
+    /* Closing: fotoclose.jpg sebagai foto penutup utama */
+    #closing {
+      min-height: auto;
+      position: relative;
+      display: grid;
+      place-items: center;
+      padding: 28px 17px 16px;
+      margin-bottom: 0;
+      text-align: center;
+      background-color: #15110e;
+      overflow: hidden;
+    }
+    .closing-photo-frame {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      max-width: 340px;
+      margin: 14px auto;
+      padding: 0;
+      border: 1px solid rgba(197, 164, 109, .55);
+      border-radius: 6px;
+      overflow: hidden;
+      background: transparent;
+      box-shadow: 0 12px 28px rgba(0, 0, 0, .55);
+    }
+    .closing-photo-frame img {
+      display: block;
+      width: 100%;
+      height: auto;
+      object-fit: contain;
+      object-position: center center;
+      border: 0;
+    }
+    #closing h2 {
+      color: var(--gold);
+      font-family: 'Great Vibes', cursive;
+      font-size: clamp(2.45rem, 10vw, 3.15rem);
+      font-weight: 400;
+      line-height: 1.08;
+      margin: 10px auto;
+      overflow-wrap: anywhere;
+    }
+    #closing p {
+      max-width: 600px;
+      margin: 0 auto;
+      color: #fff8eb;
+      font-size: .76rem;
+      line-height: 1.65;
+      text-shadow: 0 2px 10px rgba(0, 0, 0, .98), 0 1px 3px rgba(0, 0, 0, .98);
+    }
+
+    #mainContent > footer {
+      padding: 6px 8px 10px;
+      margin: 0;
+      min-height: 0;
+      text-align: center;
+      line-height: 1.25;
+      font-size: .52rem;
+      letter-spacing: .04em;
+      background: rgba(10, 9, 8, .92);
+      border-top: 1px solid rgba(197, 164, 109, .2);
+      color: rgba(255, 248, 235, .98);
+      text-shadow: 0 1px 3px rgba(0, 0, 0, .98);
+    }
+    #mainContent > footer span { color: #fff2d9; }
+
+    /* Floating widgets */
+    .music-toggle, .back-top {
+      position: fixed;
+      z-index: 2500;
+      width: 40px;
+      height: 40px;
+      display: grid;
+      place-items: center;
+      border: 1px solid var(--gold);
+      border-radius: 50%;
+      background: rgba(23, 19, 15, .9);
+      color: var(--gold);
+      box-shadow: 0 5px 20px rgba(0, 0, 0, .35);
+      transition: transform .2s ease, background .2s ease, color .2s ease, border-color .2s ease, box-shadow .2s ease;
+    }
+    .music-toggle {
+      left: max(14px, calc(50% - var(--mobile-canvas-max-width)/2 + 14px));
+      top: max(14px, calc(env(safe-area-inset-top) + 12px));
+      font-size: 1rem;
+    }
+    .music-toggle.is-playing {
+      background: rgba(197, 164, 109, .2);
+      border-color: #f6dfaa;
+      color: #f6dfaa;
+      box-shadow: 0 0 0 3px rgba(197, 164, 109, .18), 0 6px 20px rgba(0, 0, 0, .45);
+    }
+    .music-toggle.playing .music-note-glyph {
+      display: inline-block;
+      animation: spin 5s linear infinite;
+    }
+    .music-toggle.is-paused { opacity: .82; }
+
+    .back-top {
+      left: max(14px, calc(50% - var(--mobile-canvas-max-width)/2 + 14px));
+      top: calc(max(14px, calc(env(safe-area-inset-top) + 12px)) + 48px);
+      opacity: 0;
+      visibility: hidden;
+      transition: .25s;
+    }
+    .back-top.show { opacity: 1; visibility: visible; }
+
+    #siteToast {
+      position: fixed;
+      left: 50%;
+      top: 50%;
+      transform: translate(-50%, calc(-50% + 12px));
+      z-index: 3500;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      max-width: calc(100vw - 36px);
+      width: max-content;
+      padding: 9px 11px 9px 14px;
+      border: 1px solid rgba(197, 164, 109, .8);
+      border-radius: 10px;
+      background: rgba(23, 19, 15, .95);
+      color: var(--cream);
+      font-family: 'Cormorant Garamond', serif;
+      font-size: .92rem;
+      line-height: 1.35;
+      text-align: center;
+      box-shadow: 0 8px 30px rgba(0, 0, 0, .35);
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity .25s, transform .25s, visibility .25s;
+      pointer-events: auto;
+    }
+    #siteToast.show { opacity: 1; visibility: visible; transform: translate(-50%, -50%); }
+    #closeToast { flex: 0 0 auto; border: 0; background: transparent; color: var(--gold); font-size: 1rem; line-height: 1; padding: 2px 3px; }
+
+    /* Notifikasi balasan di tengah layar saat kirim ucapan dengan ikonik & nama bisa di-X */
+    #wishThanksCenterModal {
+      position: fixed;
+      inset: 0;
+      z-index: 3600;
+      display: none;
+      align-items: center;
+      justify-content: center;
+      padding: 20px;
+      background: rgba(10, 8, 6, .72);
+      backdrop-filter: blur(4px);
+      -webkit-backdrop-filter: blur(4px);
+      opacity: 0;
+      transition: opacity .24s ease;
+    }
+    #wishThanksCenterModal.active { display: flex; opacity: 1; }
+
+    .wish-thanks-center-card {
+      position: relative;
+      width: min(100%, 344px);
+      padding: 24px 20px 22px;
+      border: 1px solid rgba(246, 223, 170, .78);
+      border-radius: 14px;
+      background: linear-gradient(155deg, rgba(33, 26, 20, .98), rgba(18, 14, 11, .99));
+      color: var(--cream);
+      text-align: center;
+      box-shadow: 0 18px 46px rgba(0, 0, 0, .82), 0 0 0 1px rgba(197, 164, 109, .22) inset;
+      transform: scale(.92) translateY(8px);
+      transition: transform .26s cubic-bezier(.22, 1, .36, 1);
+    }
+    #wishThanksCenterModal.active .wish-thanks-center-card { transform: scale(1) translateY(0); }
+
+    .wish-thanks-close-x {
+      position: absolute;
+      top: 10px;
+      right: 10px;
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      border: 1px solid rgba(246, 223, 170, .65);
+      background: rgba(197, 164, 109, .18);
+      color: #f6dfaa;
+      font-size: 1.15rem;
+      font-weight: 700;
+      line-height: 1;
+      display: grid;
+      place-items: center;
+      transition: background .2s ease, color .2s ease, transform .18s ease;
+    }
+    .wish-thanks-close-x:hover { background: var(--gold); color: var(--black); transform: scale(1.08); }
+
+    .wish-thanks-iconic-wrap {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 6px;
+      width: 58px;
+      height: 58px;
+      margin: 0 auto 10px;
+      border-radius: 50%;
+      border: 1px solid rgba(246, 223, 170, .7);
+      background: radial-gradient(circle at 30% 25%, rgba(246, 223, 170, .32), rgba(23, 19, 15, .85));
+      font-size: 1.65rem;
+      transform-origin: center center;
+      animation: iconBobFloat 2.2s ease-in-out infinite;
+    }
+    .wish-thanks-sparkle {
+      font-size: .85rem;
+      color: #f6dfaa;
+      animation: iconPulseSparkle 1.9s ease-in-out infinite;
+    }
+    .wish-thanks-kicker { font-size: .58rem; letter-spacing: .24em; text-transform: uppercase; color: var(--gold); margin-bottom: 4px; }
+    .wish-thanks-heading { font-family: 'Cormorant Garamond', serif; font-size: 1.65rem; font-weight: 600; color: #fff5df; line-height: 1.15; margin-bottom: 8px; }
+    .wish-thanks-sender {
+      display: inline-block;
+      padding: 4px 14px;
+      border-radius: 999px;
+      border: 1px solid rgba(197, 164, 109, .55);
+      background: rgba(197, 164, 109, .14);
+      color: #f6dfaa;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 1.18rem;
+      font-weight: 700;
+      margin-bottom: 8px;
+      max-width: 100%;
+      overflow-wrap: anywhere;
+    }
+    .wish-thanks-desc { font-size: .76rem; color: #dfd4c5; line-height: 1.6; }
+    .wish-thanks-quote {
+      margin-top: 8px;
+      padding: 8px 10px;
+      border-radius: 8px;
+      background: rgba(197, 164, 109, .08);
+      border: 1px solid rgba(197, 164, 109, .26);
+      font-family: 'Cormorant Garamond', serif;
+      font-style: italic;
+      font-size: .96rem;
+      color: #f5efe4;
+      overflow-wrap: anywhere;
+    }
+
+    /* Bubble notifikasi ucapan memanjang center di paling bawah + tombol X */
+    #wishSentBubble {
+      position: fixed;
+      z-index: 2650;
+      left: 50%;
+      bottom: max(10px, env(safe-area-inset-bottom) + 8px);
+      width: min(calc(100vw - 18px), calc(var(--mobile-canvas-max-width) - 18px));
+      max-width: 442px;
+      padding: 8px 11px;
+      display: grid;
+      grid-template-columns: 28px minmax(0, 1fr) 26px;
+      align-items: center;
+      gap: 10px;
+      border: 1px solid rgba(197, 164, 109, .88);
+      border-radius: 999px;
+      background: linear-gradient(135deg, rgba(28, 22, 17, .96), rgba(16, 13, 10, .98));
+      color: #eee4d5;
+      box-shadow: 0 10px 28px rgba(0, 0, 0, .68), 0 0 0 1px rgba(246, 223, 170, .16) inset;
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      opacity: 0;
+      visibility: hidden;
+      transform: translateX(-50%) translateY(16px) scale(.98);
+      transition: opacity .25s cubic-bezier(.22, 1, .36, 1), transform .25s cubic-bezier(.22, 1, .36, 1), visibility .25s;
+      pointer-events: none;
+    }
+    body.no-scroll #wishSentBubble {
+      opacity: 0 !important;
+      visibility: hidden !important;
+      pointer-events: none !important;
+    }
+    #wishSentBubble.is-visible {
+      opacity: 1;
+      visibility: visible;
+      transform: translateX(-50%) translateY(0) scale(1);
+      pointer-events: auto;
+    }
+    #wishSentBubble.is-swapping .wish-bubble-body { opacity: .15; transform: translateX(-6px); }
+    #wishSentBubble .wish-bubble-icon {
+      grid-column: 1;
+      grid-row: 1;
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      display: grid;
+      place-items: center;
+      color: #20170d;
+      background: linear-gradient(135deg, #f6dfaa, #c5a46d);
+      font-size: 13px;
+      line-height: 1;
+      flex-shrink: 0;
+      animation: heartPulseSoft 2s ease-in-out infinite;
+    }
+    #wishSentBubble .wish-bubble-body {
+      grid-column: 2;
+      grid-row: 1;
+      min-width: 0;
+      text-align: left;
+      transition: opacity .18s ease, transform .18s ease;
+    }
+    #wishSentBubble .wish-bubble-head { display: flex; align-items: center; gap: 6px; line-height: 1.15; margin-bottom: 1px; }
+    #wishSentBubble .wish-bubble-title {
+      margin: 0;
+      color: #e6c16c;
+      font-size: 8px;
+      font-weight: 700;
+      letter-spacing: .08em;
+      text-transform: uppercase;
+      white-space: nowrap;
+      flex-shrink: 0;
+    }
+    #wishSentBubble .wish-bubble-name {
+      color: #fff3dc;
+      font-size: 11px;
+      font-weight: 700;
+      line-height: 1.2;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    #wishSentBubble .wish-bubble-message {
+      margin: 0;
+      color: #dfd4c5;
+      font-size: 10.5px;
+      line-height: 1.3;
+      white-space: nowrap;
+      overflow: hidden;
+      text-overflow: ellipsis;
+    }
+    #wishSentBubble .wish-bubble-close {
+      grid-column: 3;
+      grid-row: 1;
+      border: 1px solid rgba(197, 164, 109, .7);
+      padding: 0;
+      width: 26px;
+      height: 26px;
+      border-radius: 50%;
+      color: #f6dfaa;
+      background: rgba(197, 164, 109, .24);
+      font-size: 15px;
+      font-weight: 700;
+      line-height: 1;
+      display: grid;
+      place-items: center;
+      transition: background .2s ease, color .2s ease, transform .18s ease;
+    }
+    #wishSentBubble .wish-bubble-close:hover { background: var(--gold); color: var(--black); transform: scale(1.08); }
+  </style>
+</head>
+<body class="no-scroll">
+  <!-- Ambient floating love and star charms -->
+  <div id="ambientLoveStars" aria-hidden="true"></div>
+
+  <!-- Cover section -->
+  <section id="cover" aria-label="Sampul undangan">
+    <img class="cover-photo" id="coverPhoto" src="cover.jpg" alt="Sampul Undangan A&amp;S" decoding="async" fetchpriority="high">
+    <div class="cover-frame">
+      <div class="cover-top-brand">
+        <span class="cover-brand-eyebrow">Wedding Invitation</span>
+        <span class="cover-brand-mark">A<span class="cover-brand-heart">♥</span>S</span>
+      </div>
+      <div class="cover-bottom">
+        <p class="guest-label">Kepada Yth.<span id="guestName">Tamu Undangan</span><span class="guest-apology">Mohon maaf apabila ada kesalahan penulisan nama / gelar</span></p>
+        <button type="button" class="btn open-btn" id="openInvitation" onclick="openInvitationNow()">Buka Undangan ✦</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- Main invitation container -->
+  <main id="mainContent">
+    <!-- Shared background video element -->
+    <video class="shared-section-video-bg" id="sharedSectionBackground" src="bg.mp4" autoplay muted loop playsinline preload="auto">
+      <source id="bgVideoSource" src="bg.mp4" type="video/mp4">
+    </video>
+
+    <!-- Opening hero video -->
+    <section class="hero" id="home">
+      <video class="hero-video" id="heroVideo" src="video1.mp4" autoplay muted loop playsinline preload="auto">
+        <source id="openingVideoSource" src="video1.mp4" type="video/mp4">
+      </video>
+    </section>
+
+    <!-- Verse & quote section -->
+    <section class="section quote-section" id="quote">
+      <div class="section-inner reveal-item">
+        <span class="quote-iconic-badge" aria-hidden="true">🤲</span>
+        <p class="eyebrow">Our Promise</p>
+        <h2 class="section-title">QS. Ar-Rum: 21</h2>
+        <div class="ornament"><span class="ornament-symbol">❦</span></div>
+        <p class="arabic-verse" lang="ar" dir="rtl">وَمِنْ اٰيٰتِهٖٓ اَنْ خَلَقَ لَكُمْ مِّنْ اَنْفُسِكُمْ اَزْوَاجًا لِّتَسْكُنُوْٓا اِلَيْهَا وَجَعَلَ بَيْنَكُمْ مَّوَدَّةً وَّرَحْمَةً ۗ اِنَّ فِيْ ذٰلِكَ لَاٰيٰتٍ لِّقَوْمٍ يَّتَفَكَّرُوْنَ</p>
+        <p class="quote" style="margin-top:24px">“Dan di antara tanda-tanda (kebesaran)-Nya ialah Dia menciptakan pasangan-pasangan untukmu dari jenismu sendiri, agar kamu cenderung dan merasa tenteram kepadanya, dan Dia menjadikan di antaramu rasa kasih dan sayang.”</p>
+      </div>
+    </section>
+
+    <!-- Couple profile section -->
+    <section class="section" id="couple">
+      <div class="section-inner reveal-item">
+        <div>
+          <p class="eyebrow">The Bride &amp; Groom</p>
+          <h2 class="section-title">Assalamu’alaikum<br>Warahmatullahi Wabarakatuh</h2>
+          <p class="section-desc">Dengan memohon rahmat dan ridha Allah SWT, kami bermaksud menyelenggarakan pernikahan putra-putri kami.</p>
+        </div>
+        <div class="couple-grid">
+          <article class="couple-card">
+            <img class="portrait" id="groomPhoto" src="Pria.jpg" alt="Foto mempelai pria" decoding="async" fetchpriority="high">
+            <strong class="couple-full-name">Setianang Puji Utomo</strong>
+            <h3 class="couple-name">Anang</h3>
+            <p class="couple-info">Putra Ke-1
+Bapak Sumardi &amp; Ibu Mumaetun</p>
+          </article>
+          <div class="couple-joiner" aria-label="dan">&amp;</div>
+          <article class="couple-card">
+            <img class="portrait" id="bridePhoto" src="Wanita.jpg" alt="Foto mempelai wanita" decoding="async" fetchpriority="high">
+            <strong class="couple-full-name">Tri Septiyani</strong>
+            <h3 class="couple-name">Septi</h3>
+            <p class="couple-info">Putri Ke-3
+Bapak Sunardi &amp; Ibu Robiyah</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Love story section -->
+    <section class="section story-section" id="story">
+      <div class="section-inner reveal-item">
+        <div>
+          <p class="eyebrow">Our Journey</p>
+          <h2 class="section-title">The Love Story</h2>
+          <p class="section-desc">Setiap kisah memiliki awal yang indah. Inilah perjalanan yang membawa kami sampai pada hari istimewa ini.</p>
+        </div>
+        <div class="story-grid" id="storyGrid">
+          <article class="story-card"><img class="story-lightbox-trigger lazy-media-loading" id="storyImg0" src="cerita1.jpg" alt="Momen kebersamaan pertama" decoding="async"></article>
+          <article class="story-card"><img class="story-lightbox-trigger lazy-media-loading" id="storyImg1" src="cerita2.jpg" alt="Momen kebersamaan kedua" decoding="async"></article>
+          <article class="story-card"><img class="story-lightbox-trigger lazy-media-loading" id="storyImg2" src="cerita3.jpg" alt="Momen kebersamaan ketiga" decoding="async"></article>
+        </div>
+        <p class="story-long-text">Tidak ada pertemuan yang benar-benar kebetulan. Kami percaya, setiap langkah dan cerita telah membawa kami menuju hari ini. Dari dua perjalanan yang berbeda, Allah mempertemukan kami untuk saling mengenal, belajar, tumbuh, dan akhirnya memilih berjalan bersama. Semoga awal ini menjadi perjalanan penuh cinta, kesabaran, keberkahan, dan doa hingga selamanya.</p>
+      </div>
+    </section>
+
+    <!-- Gallery section -->
+    <section class="section" id="gallery">
+      <div class="section-inner reveal-item">
+        <div>
+          <p class="eyebrow">Captured Moments</p>
+          <h2 class="section-title">Our Gallery</h2>
+          <p class="section-desc">3 preview photo pilihan kami. Klik View Gallery untuk melihat seluruh foto galeri.</p>
+        </div>
+        <div class="gallery-carousel-wrap">
+          <div class="gallery-grid preview-mode" id="galleryGrid"></div>
+          <div class="gallery-actions-row">
+            <button type="button" class="btn" id="viewGalleryBtn">View Gallery</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Lightbox modal -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Pratinjau foto">
+      <button class="lightbox-close" id="closeLightbox" type="button" aria-label="Tutup foto">×</button>
+      <button class="lightbox-nav prev" id="lightboxPrev" type="button" aria-label="Foto sebelumnya">‹</button>
+      <img id="lightboxImage" src="" alt="Foto galeri ukuran besar">
+      <button class="lightbox-nav next" id="lightboxNext" type="button" aria-label="Foto berikutnya">›</button>
+    </div>
+
+    <!-- Events & countdown section -->
+    <section class="section event-section" id="events">
+      <div class="section-inner reveal-item">
+        <div>
+          <p class="eyebrow">Save the Date</p>
+          <h2 class="section-title">Akad &amp; Resepsi</h2>
+          <p class="section-desc">Merupakan suatu kehormatan dan kebahagiaan bagi kami apabila Anda berkenan hadir untuk memberikan doa restu.</p>
+          <p class="countdown-date-banner" id="countdownTargetDate"><strong>15 Januari 2027</strong></p>
+          <div class="countdown" id="countdown"></div>
+        </div>
+        <div class="event-grid">
+          <article class="event-card">
+            <p class="eyebrow">Sacred Blessing</p>
+            <h3>Akad Nikah</h3>
+            <div class="ornament"><span class="ornament-symbol">✦</span></div>
+            <p class="event-date date-bold" id="akadDateText"><strong>15 Januari 2027</strong></p>
+            <p id="akadVenue">Kediaman Mempelai Wanita</p>
+            <p id="akadAddress">Tampingan, Sukomarto, Jumo, Temanggung</p>
+            <div class="event-actions">
+              <a class="btn btn-outline" id="akadMap" href="https://maps.app.goo.gl/KYdAduQLdMbiKBDj7" target="_blank" rel="noopener">Lihat Lokasi</a>
+            </div>
+          </article>
+          <article class="event-card">
+            <p class="eyebrow">The Celebration</p>
+            <h3>Resepsi</h3>
+            <div class="ornament"><span class="ornament-symbol">✦</span></div>
+            <p class="event-date date-bold" id="resepsiDateText"><strong>15 Januari 2027</strong></p>
+            <p id="resepsiVenue">Kediaman Mempelai Wanita</p>
+            <p id="resepsiAddress">Tampingan, Sukomarto, Jumo, Temanggung</p>
+            <div class="event-actions">
+              <a class="btn btn-outline" id="resepsiMap" href="https://maps.app.goo.gl/KYdAduQLdMbiKBDj7" target="_blank" rel="noopener">Lihat Lokasi</a>
+            </div>
+          </article>
+          <article class="event-card" id="ngunduhCard">
+            <p class="eyebrow">The Homecoming</p>
+            <h3>Ngunduh Mantu</h3>
+            <div class="ornament"><span class="ornament-symbol">✦</span></div>
+            <p class="event-date date-bold ngunduh-date-highlight" id="ngunduhDateText"><strong>18 Januari 2027</strong></p>
+            <p id="ngunduhVenue">Kediaman Mempelai Pria</p>
+            <p id="ngunduhAddress">Rt.10/Rw.02, Tawangsari, Wonoboyo, Temanggung</p>
+            <div class="event-actions">
+              <a class="btn btn-outline" id="ngunduhMap" href="https://maps.app.goo.gl/tsuKDsgsA4kyEV6C9" target="_blank" rel="noopener">Lihat Lokasi</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- RSVP section -->
+    <section class="section" id="rsvp">
+      <div class="section-inner reveal-item">
+        <div>
+          <p class="eyebrow">Kindly Reply</p>
+          <h2 class="section-title">RSVP</h2>
+          <p class="section-desc">Mohon konfirmasi kehadiran Anda melalui formulir berikut.</p>
+        </div>
+        <form class="rsvp-form" id="rsvpForm">
+          <div class="form-group">
+            <label for="rsvpName">Nama</label>
+            <input class="form-control" id="rsvpName" name="name" required placeholder="Masukkan nama Anda">
+          </div>
+          <div class="form-group">
+            <label for="rsvpAttendance">Konfirmasi Kehadiran</label>
+            <select class="form-control" id="rsvpAttendance" name="attendance" required>
+              <option value="">Pilih jawaban</option>
+              <option value="Hadir">InsyaAllah hadir</option>
+              <option value="Tidak hadir">Mohon maaf, belum bisa hadir</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="rsvpGuests">Jumlah Tamu</label>
+            <select class="form-control" id="rsvpGuests" name="guests">
+              <option value="1">1 orang</option>
+              <option value="2">2 orang</option>
+              <option value="3">3 orang</option>
+              <option value="4">4 orang</option>
+            </select>
+          </div>
+          <button class="btn" type="submit">Kirim Konfirmasi</button>
+          <div class="rsvp-autotype-box" id="rsvpAutoTypeBox" aria-live="polite">
+            <span class="rsvp-autotype-prefix">✦ Preview</span>
+            <span class="rsvp-autotype-text" id="rsvpAutoTypeText"></span>
+            <span class="rsvp-autotype-caret" aria-hidden="true"></span>
+          </div>
+          <p class="form-status" id="rsvpStatus" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- Wedding gift section -->
+    <section class="section gift-section" id="gift">
+      <div class="section-inner reveal-item">
+        <div>
+          <p class="eyebrow">A Token of Love</p>
+          <h2 class="section-title">Wedding Gift</h2>
+          <p class="section-desc">Doa restu Anda merupakan hadiah terindah bagi kami. Namun, apabila Anda ingin berbagi tanda kasih, dapat melalui informasi berikut.</p>
+        </div>
+        <div class="bank-grid" id="bankGrid"></div>
+        <div class="gift-address">
+          <p class="eyebrow">Kirim Hadiah</p>
+          <h3 class="serif gold" style="font-size:1.8rem;margin:10px 0">Alamat Penerima</h3>
+          <p id="giftRecipient">Septiyani</p>
+          <p id="giftAddressText">Tampingan Rt.02/Rw.04, Tampingan, Sukomarto, Jumo, Temanggung</p>
+          <button class="copy-btn" id="copyAddress" type="button">Salin Alamat</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Wishes & slideshow section -->
+    <section class="section" id="wishes">
+      <div class="section-inner reveal-item">
+        <div>
+          <p class="eyebrow">Words from the Heart</p>
+          <h2 class="section-title">Ucapan Terkirim</h2>
+          <p class="section-desc">Kirimkan doa terbaik Anda untuk perjalanan baru kami.</p>
+        </div>
+        <form class="rsvp-form" id="wishForm">
+          <div class="form-group">
+            <label for="wishName">Nama</label>
+            <input class="form-control" id="wishName" required placeholder="Nama Anda">
+          </div>
+          <div class="form-group">
+            <label for="wishMessage">Ucapan dan Doa</label>
+            <textarea class="form-control" id="wishMessage" required placeholder="Tuliskan ucapan terbaik Anda..."></textarea>
+          </div>
+          <button class="btn" type="submit">Kirim Ucapan</button>
+          <p class="form-status" id="wishStatus" aria-live="polite"></p>
+        </form>
+
+        <div class="wishes-slideshow-box" id="wishesSlideshowBox">
+          <div class="wishes-slideshow-track" id="wishesSlideshowTrack" aria-label="Slideshow ucapan terkirim"></div>
+          <div class="wishes-nav-controls">
+            <button type="button" class="wishes-slide-btn" id="wishSlidePrev" aria-label="Geser ke kiri">‹</button>
+            <button type="button" class="wishes-slide-btn" id="wishSlideNext" aria-label="Geser ke kanan">›</button>
+          </div>
+        </div>
+
+        <div class="wishes-list" id="wishesList"></div>
+        <button class="btn btn-outline" id="showAllWishes" type="button" hidden>Lihat selengkapnya ↓</button>
+      </div>
+    </section>
+
+    <!-- Closing section: fotoclose.jpg sebagai foto penutup utama -->
+    <section class="closing" id="closing">
+      <div class="section-inner reveal-item">
+        <p class="eyebrow">Forever Begins Here</p>
+        <figure class="closing-photo-frame">
+          <img id="closingBgImage" class="lazy-media-loading" src="fotoclose.jpg" alt="Foto penutup Anang & Septi" decoding="async">
+        </figure>
+        <h2 id="closingNames">Anang &amp; Septi</h2>
+        <p>Terima kasih telah menjadi bagian dari cerita kami. Kehadiran, doa, dan restu yang Anda berikan adalah kebahagiaan yang begitu berarti bagi kami. Semoga Allah senantiasa melimpahkan keberkahan, menjaga langkah kita dalam kebaikan, dan mempertemukan kita kembali dalam kebahagiaan.</p>
+        <div class="ornament"><span class="ornament-symbol">❦</span></div>
+        <p>Dengan penuh rasa syukur dan kasih, kami menantikan doa restu Anda. Wassalamu’alaikum Warahmatullahi Wabarakatuh.</p>
+      </div>
+    </section>
+
+    <!-- Compact footer pepet di paling bawah -->
+    <footer>
+      <div><span>Founded By A&amp;S</span> · <span>ANANG ♡ SEPTI</span> · <span>15 JANUARI 2027</span></div>
+    </footer>
+  </main>
+
+  <!-- Notifikasi balasan di tengah layar saat kirim ucapan dengan ikonik & nama bisa di-X -->
+  <div id="wishThanksCenterModal" role="dialog" aria-modal="true" aria-labelledby="wishThanksHeading">
+    <div class="wish-thanks-center-card">
+      <button type="button" class="wish-thanks-close-x" id="wishThanksCloseBtn" aria-label="Tutup notifikasi balasan">×</button>
+      <div class="wish-thanks-iconic-wrap" aria-hidden="true">
+        <span>💐</span>
+        <span class="wish-thanks-sparkle">✦</span>
+      </div>
+      <p class="wish-thanks-kicker">Balasan Ucapan &amp; Doa</p>
+      <h3 class="wish-thanks-heading" id="wishThanksHeading">Terima Kasih</h3>
+      <div class="wish-thanks-sender" id="wishThanksSenderName">Tamu Undangan</div>
+      <p class="wish-thanks-desc" id="wishThanksReplyText">Ucapan dan doa restu Anda telah kami terima dengan penuh syukur. Semoga Allah membalas dengan kebaikan berlipat untuk Anda.</p>
+      <div class="wish-thanks-quote" id="wishThanksQuotePreview"></div>
+    </div>
+  </div>
+
+  <!-- Bubble notifikasi ucapan memanjang center di paling bawah + tombol X (tampil setelah klik Buka Undangan) -->
+  <aside id="wishSentBubble" role="status" aria-live="polite">
+    <span class="wish-bubble-icon" aria-hidden="true">💌</span>
+    <div class="wish-bubble-body">
+      <div class="wish-bubble-head">
+        <span class="wish-bubble-title">Ucapan</span>
+        <span class="wish-bubble-title">·</span>
+        <strong class="wish-bubble-name" id="wishBubbleName">Ayu</strong>
+      </div>
+      <p class="wish-bubble-message" id="wishBubbleMessage">HPWD Anang dan Septi, semoga sakinah mawadah warahmah ya!</p>
+    </div>
+    <button class="wish-bubble-close" id="wishBubbleClose" type="button" aria-label="Tutup bubble ucapan">×</button>
+  </aside>
+
+  <div id="siteToast" role="status" aria-live="polite">
+    <span id="siteToastMessage"></span>
+    <button id="closeToast" type="button" aria-label="Tutup notifikasi">×</button>
+  </div>
+
+  <audio id="weddingMusic" src="music.mp3" autoplay loop preload="metadata"></audio>
+  <button class="music-toggle is-paused" id="musicToggle" type="button" aria-label="Putar atau jeda musik latar" title="Musik Latar"><span class="music-note-glyph" aria-hidden="true">♫</span></button>
+  <button class="back-top" id="backTop" type="button" aria-label="Kembali ke atas">↑</button>
+
+  <script>
+    'use strict';
+
+    // Firebase Realtime Database khusus untuk ucapan yang dikirim
+    const WISHES_FIREBASE_DB_URL = 'https://undangan-e826b-default-rtdb.firebaseio.com';
+
+    // Konfigurasi aset & data statis langsung di HTML (edit langsung di kode/aset folder)
+    const INVITATION_ASSETS = Object.freeze({
+      coverPhoto: 'cover.jpg',
+      openPhoto: 'open.jpg',
+      openingVideo: 'video1.mp4',
+      bgVideo: 'bg.mp4',
+      musicAudio: 'music.mp3',
+      rsvpBackground: 'rsvp.jpg',
+      closingPhoto: 'fotoclose.jpg',
+      groomPhoto: 'Pria.jpg',
+      groomFallbackPhoto: 'Pria.png',
+      bridePhoto: 'Wanita.jpg',
+      brideFallbackPhoto: 'Wanita.png',
+      storyPhotos: ['cerita1.jpg', 'cerita2.jpg', 'cerita3.jpg'],
+      galleryPhotos: Array.from({ length: 15 }, (_, i) => `FOTO (${i + 1}).jpg`),
+      previewCount: 3
+    });
+
+    const MAPS_AKAD_RESEPSI = 'https://maps.app.goo.gl/KYdAduQLdMbiKBDj7';
+    const MAPS_NGUNDUH_MANTU = 'https://maps.app.goo.gl/tsuKDsgsA4kyEV6C9';
+
+    const INVITATION_INFO = Object.freeze({
+      groomShort: 'Anang',
+      brideShort: 'Septi',
+      resepsiDateIso: '2027-01-15T11:00:00',
+      akadAddress: 'Tampingan, Sukomarto, Jumo, Temanggung',
+      resepsiAddress: 'Tampingan, Sukomarto, Jumo, Temanggung',
+      ngunduhAddress: 'Rt.10/Rw.02, Tawangsari, Wonoboyo, Temanggung',
+      akadMapUrl: MAPS_AKAD_RESEPSI,
+      resepsiMapUrl: MAPS_AKAD_RESEPSI,
+      ngunduhMapUrl: MAPS_NGUNDUH_MANTU,
+      waNumber: '6285640568490',
+      giftRecipient: 'Septiyani',
+      giftAddress: 'Tampingan Rt.02/Rw.04, Tampingan, Sukomarto, Jumo, Temanggung',
+      banks: [
+        { bank: 'BNI', account: '1543548973', owner: 'Tri Septiyani' },
+        { bank: 'BCA', account: '0132510031', owner: 'Tri Septiyani' },
+        { bank: 'BCA', account: '7621416115', owner: 'Setianang Puji Utomo' }
+      ]
+    });
+
+    const INITIAL_WISHES = [
+      { id: 'w_1', name: 'Ayu', message: 'HPWD Anang dan Septi, semoga sakinah mawadah warahmah ya!', timeOnly: '09:15 WIB', createdAt: '2026-12-01T09:15:00.000Z' },
+      { id: 'w_2', name: 'Rizky', message: 'Selamat Septi dan suami! Semoga makin kompak dan bahagia terus.', timeOnly: '10:02 WIB', createdAt: '2026-12-01T10:02:00.000Z' },
+      { id: 'w_3', name: 'Dina', message: 'Selamat Anang dan istri! Langgeng terus sampai kakek nenek ya.', timeOnly: '10:45 WIB', createdAt: '2026-12-01T10:45:00.000Z' },
+      { id: 'w_4', name: 'Fajar', message: 'Cie udah sah nih Anang & Septi, semoga penuh berkah dan tawa selalu.', timeOnly: '11:20 WIB', createdAt: '2026-12-01T11:20:00.000Z' },
+      { id: 'w_5', name: 'Nadia', message: 'Happy wedding Anang & Septi! Semoga rumah tangganya adem terus.', timeOnly: '12:10 WIB', createdAt: '2026-12-01T12:10:00.000Z' }
+    ];
+
+    let allWishesData = [...INITIAL_WISHES];
+    let isFullGalleryExpanded = false;
+    let isInvitationOpened = false;
+
+    const $ = s => document.querySelector(s);
+
+    function escapeHTML(str) {
+      return String(str).replace(/[&<>"']/g, c => ({
+        '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#039;'
+      }[c]));
+    }
+
+    function encodeAssetFile(path) {
+      if (!path) return '';
+      if (/^(data:|blob:|https?:\/\/|\/)/i.test(path)) return path;
+      return encodeURI(path);
+    }
+
+    function formatTimeOnly(dateObj) {
+      const hh = String(dateObj.getHours()).padStart(2, '0');
+      const mm = String(dateObj.getMinutes()).padStart(2, '0');
+      return `${hh}:${mm} WIB`;
+    }
+
+    async function copyText(value) {
+      try {
+        if (navigator.clipboard && window.isSecureContext) {
+          await navigator.clipboard.writeText(value);
+        } else {
+          const t = document.createElement('textarea');
+          t.value = value;
+          t.style.position = 'fixed';
+          t.style.opacity = '0';
+          document.body.appendChild(t);
+          t.select();
+          document.execCommand('copy');
+          t.remove();
+        }
+        return true;
+      } catch (e) {
+        showToast('Salin manual: ' + value);
+        return false;
+      }
+    }
+
+    let toastTimer;
+    function showToast(message) {
+      const toast = $('#siteToast');
+      if (!toast) return;
+      $('#siteToastMessage').textContent = message;
+      toast.classList.add('show');
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => toast.classList.remove('show'), 2600);
+    }
+    $('#closeToast')?.addEventListener('click', () => {
+      clearTimeout(toastTimer);
+      $('#siteToast')?.classList.remove('show');
+    });
+
+    function initAmbientLoveStars() {
+      const container = $('#ambientLoveStars');
+      if (!container || container.dataset.ready === 'true') return;
+      container.dataset.ready = 'true';
+
+      const symbols = [
+        { char: '💕', isHeart: true },
+        { char: '♥', isHeart: true },
+        { char: '✦', isHeart: false },
+        { char: '✨', isHeart: false },
+        { char: '💕', isHeart: true },
+        { char: '✦', isHeart: false },
+        { char: '♥', isHeart: true },
+        { char: '✨', isHeart: false },
+        { char: '💕', isHeart: true },
+        { char: '✦', isHeart: false }
+      ];
+
+      const frag = document.createDocumentFragment();
+      symbols.forEach((item, idx) => {
+        const el = document.createElement('span');
+        el.className = `floating-charm${item.isHeart ? ' is-heart' : ''}`;
+        el.textContent = item.char;
+        const leftPct = 8 + ((idx * 9.2) % 84);
+        const duration = 9.5 + (idx % 5) * 2.2;
+        const delay = -((idx * 1.9) % duration);
+        const driftX = (idx % 2 === 0 ? 1 : -1) * (10 + (idx % 4) * 5);
+        const sizeRem = 0.72 + (idx % 3) * 0.16;
+
+        el.style.left = `${leftPct}%`;
+        el.style.fontSize = `${sizeRem}rem`;
+        el.style.setProperty('--drift-x', `${driftX}px`);
+        el.style.animationDuration = `${duration}s`;
+        el.style.animationDelay = `${delay}s`;
+        frag.appendChild(el);
+      });
+
+      container.appendChild(frag);
+    }
+
+    function attachImageLoadStates(imgEl) {
+      if (!imgEl || imgEl.dataset.loadStateAttached === 'true') return;
+      imgEl.dataset.loadStateAttached = 'true';
+      imgEl.addEventListener('load', () => {
+        imgEl.classList.remove('lazy-media-loading', 'is-error');
+        imgEl.classList.add('lazy-media-ready');
+      });
+      imgEl.addEventListener('error', () => {
+        imgEl.classList.remove('lazy-media-loading');
+        imgEl.classList.add('is-error');
+      });
+    }
+
+    function setupPortraitImage(imgEl, primaryFile, fallbackFile) {
+      if (!imgEl) return;
+      imgEl.classList.remove('lazy-media-loading');
+      imgEl.classList.add('lazy-media-ready');
+      imgEl.src = encodeAssetFile(primaryFile);
+      imgEl.addEventListener('error', function handlePortraitFallback() {
+        if (fallbackFile && this.dataset.triedPortraitFallback !== 'true') {
+          this.dataset.triedPortraitFallback = 'true';
+          this.classList.remove('is-error');
+          this.src = encodeAssetFile(fallbackFile);
+        } else {
+          this.classList.add('is-error');
+        }
+      }, { once: false });
+    }
+
+    function applyClosingPhoto() {
+      const closingImg = $('#closingBgImage');
+      const photoUrl = encodeAssetFile(INVITATION_ASSETS.closingPhoto);
+      if (!closingImg || !photoUrl) return;
+      attachImageLoadStates(closingImg);
+      closingImg.src = photoUrl;
+    }
+
+    function warmUpAllInvitationAssets() {
+      const imagePaths = [
+        INVITATION_ASSETS.coverPhoto,
+        INVITATION_ASSETS.openPhoto,
+        INVITATION_ASSETS.groomPhoto,
+        INVITATION_ASSETS.groomFallbackPhoto,
+        INVITATION_ASSETS.bridePhoto,
+        INVITATION_ASSETS.brideFallbackPhoto,
+        INVITATION_ASSETS.rsvpBackground,
+        INVITATION_ASSETS.closingPhoto,
+        ...INVITATION_ASSETS.storyPhotos,
+        ...INVITATION_ASSETS.galleryPhotos
+      ];
+      imagePaths.forEach(rawPath => {
+        const src = encodeAssetFile(rawPath);
+        if (!src) return;
+        const preloader = new Image();
+        preloader.decoding = 'async';
+        preloader.src = src;
+      });
+    }
+
+    function initStaticAssets() {
+      const coverImg = $('#coverPhoto');
+      if (coverImg) {
+        attachImageLoadStates(coverImg);
+        coverImg.src = encodeAssetFile(INVITATION_ASSETS.coverPhoto);
+        coverImg.addEventListener('error', function handleCoverFallback() {
+          if (this.dataset.triedOpenFallback !== 'true') {
+            this.dataset.triedOpenFallback = 'true';
+            this.src = encodeAssetFile(INVITATION_ASSETS.openPhoto);
+          } else {
+            this.classList.add('is-error');
+          }
+        }, { once: false });
+      }
+
+      setupPortraitImage($('#groomPhoto'), INVITATION_ASSETS.groomPhoto, INVITATION_ASSETS.groomFallbackPhoto);
+      setupPortraitImage($('#bridePhoto'), INVITATION_ASSETS.bridePhoto, INVITATION_ASSETS.brideFallbackPhoto);
+
+      ['#storyImg0', '#storyImg1', '#storyImg2', '#closingBgImage'].forEach(sel => {
+        const el = $(sel);
+        if (el) attachImageLoadStates(el);
+      });
+
+      const rsvpBgUrl = encodeAssetFile(INVITATION_ASSETS.rsvpBackground);
+      if (rsvpBgUrl) {
+        document.documentElement.style.setProperty('--rsvp-bg-image', `url("${rsvpBgUrl}")`);
+      }
+
+      applyClosingPhoto();
+      warmUpAllInvitationAssets();
+
+      ['#heroVideo', '#sharedSectionBackground'].forEach(sel => {
+        const vid = $(sel);
+        if (!vid) return;
+        vid.loop = true;
+        vid.muted = true;
+        vid.defaultMuted = true;
+        vid.playsInline = true;
+        vid.preload = 'auto';
+        vid.addEventListener('ended', () => {
+          try {
+            if (Number.isFinite(vid.duration) && vid.duration > 0.1) vid.currentTime = 0.01;
+            else vid.currentTime = 0;
+          } catch (e) {}
+          if (shouldVideoPlayNow(vid) && vid.paused) vid.play().catch(() => {});
+        });
+        vid.addEventListener('loadeddata', () => {
+          if (shouldVideoPlayNow(vid) && vid.paused) vid.play().catch(() => {});
+        });
+      });
+
+      if ($('#akadAddress')) $('#akadAddress').textContent = INVITATION_INFO.akadAddress;
+      if ($('#resepsiAddress')) $('#resepsiAddress').textContent = INVITATION_INFO.resepsiAddress;
+      if ($('#ngunduhAddress')) $('#ngunduhAddress').textContent = INVITATION_INFO.ngunduhAddress;
+      if ($('#akadMap')) $('#akadMap').href = MAPS_AKAD_RESEPSI;
+      if ($('#resepsiMap')) $('#resepsiMap').href = MAPS_AKAD_RESEPSI;
+      if ($('#ngunduhMap')) $('#ngunduhMap').href = MAPS_NGUNDUH_MANTU;
+    }
+
+    function renderBankGrid() {
+      const bankGrid = $('#bankGrid');
+      if (!bankGrid) return;
+      bankGrid.innerHTML = '';
+      const bankIcons = ['💳', '🏦', '💎'];
+      INVITATION_INFO.banks.forEach((b, idx) => {
+        const card = document.createElement('div');
+        card.className = 'bank-card';
+        card.innerHTML = `
+          <div class="bank-card-iconic" aria-hidden="true">${bankIcons[idx % bankIcons.length]}</div>
+          <h3>${escapeHTML(b.bank)}</h3>
+          <p>No. Rekening: <strong>${escapeHTML(b.account)}</strong></p>
+          <p>Atas Nama: ${escapeHTML(b.owner)}</p>
+          <button class="copy-btn" type="button" data-copy="${escapeHTML(b.account)}">Salin No. Rekening</button>
+        `;
+        bankGrid.appendChild(card);
+      });
+    }
+
+    function getGalleryPhotoSources() {
+      return INVITATION_ASSETS.galleryPhotos.map(encodeAssetFile);
+    }
+
+    function getLightboxItems() {
+      const items = [];
+      INVITATION_ASSETS.storyPhotos.forEach((raw, idx) => {
+        const src = encodeAssetFile(raw);
+        if (src) items.push({ src, alt: `Momen kebersamaan ${idx + 1}` });
+      });
+      getGalleryPhotoSources().forEach((src, idx) => {
+        if (src) items.push({ src, alt: `Foto galeri ${idx + 1}` });
+      });
+      return items;
+    }
+
+    function renderGalleryGrid() {
+      const galleryGrid = $('#galleryGrid');
+      const viewBtn = $('#viewGalleryBtn');
+      if (!galleryGrid) return;
+
+      const photos = getGalleryPhotoSources();
+      galleryGrid.classList.toggle('preview-mode', !isFullGalleryExpanded);
+      galleryGrid.classList.toggle('expanded-mode', isFullGalleryExpanded);
+
+      galleryGrid.innerHTML = '';
+      photos.forEach((src, idx) => {
+        const btn = document.createElement('button');
+        btn.type = 'button';
+        btn.className = 'gallery-item';
+        if (!isFullGalleryExpanded && idx >= INVITATION_ASSETS.previewCount) {
+          btn.hidden = true;
+        }
+        btn.innerHTML = `
+          <img class="lazy-media-loading" src="${escapeHTML(src)}" alt="Foto galeri ${idx + 1}" decoding="async"
+            onload="this.classList.remove('lazy-media-loading'); this.classList.add('lazy-media-ready');"
+            onerror="this.classList.remove('lazy-media-loading'); this.classList.add('is-error'); if (this.closest('.gallery-item')) this.closest('.gallery-item').hidden = true;">
+        `;
+        galleryGrid.appendChild(btn);
+      });
+
+      if (viewBtn) {
+        viewBtn.textContent = isFullGalleryExpanded ? 'Tutup Galeri' : 'View Gallery';
+      }
+    }
+
+    $('#viewGalleryBtn')?.addEventListener('click', () => {
+      isFullGalleryExpanded = !isFullGalleryExpanded;
+      renderGalleryGrid();
+      if (!isFullGalleryExpanded) {
+        $('#gallery')?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    });
+
+    function updateCountdown() {
+      const target = new Date(INVITATION_INFO.resepsiDateIso);
+      const diffTotal = Math.max(0, target.getTime() - Date.now());
+      const days = Math.floor(diffTotal / 86400000);
+      const hours = Math.floor((diffTotal % 86400000) / 3600000);
+      const minutes = Math.floor((diffTotal % 3600000) / 60000);
+      const seconds = Math.floor((diffTotal % 60000) / 1000);
+
+      const countdownEl = $('#countdown');
+      if (countdownEl) {
+        countdownEl.innerHTML = [
+          { n: days, l: 'Hari' },
+          { n: hours, l: 'Jam' },
+          { n: minutes, l: 'Menit' },
+          { n: seconds, l: 'Detik' }
+        ].map(box => `
+          <div class="countdown-box">
+            <span class="countdown-number">${String(box.n).padStart(2, '0')}</span>
+            <span class="countdown-label">${box.l}</span>
+          </div>
+        `).join('');
+      }
+    }
+
+    function shouldVideoPlayNow(videoEl) {
+      if (!videoEl || document.hidden || !isInvitationOpened) return false;
+      const cover = $('#cover');
+      if (cover && !cover.classList.contains('closed')) return false;
+
+      const mainEl = $('#mainContent');
+      if (!mainEl) return false;
+      const mainRect = mainEl.getBoundingClientRect();
+      if (mainRect.bottom <= 0 || mainRect.top >= window.innerHeight) return false;
+
+      if (videoEl.id === 'heroVideo') {
+        const rect = videoEl.getBoundingClientRect();
+        return rect.bottom > mainRect.top && rect.top < mainRect.bottom;
+      }
+      return true;
+    }
+
+    function syncAllVideoPlayback() {
+      ['#heroVideo', '#sharedSectionBackground'].forEach(sel => {
+        const vid = $(sel);
+        if (!vid) return;
+        if (shouldVideoPlayNow(vid)) {
+          if (vid.paused) vid.play().catch(() => {});
+        } else if (!vid.paused) {
+          vid.pause();
+        }
+      });
+    }
+
+    function openInvitationNow() {
+      initAmbientLoveStars();
+      isInvitationOpened = true;
+      userManuallyPausedMusic = false;
+      hasUserInteractedForAudio = true;
+      attemptAutoplayMusic(true);
+
+      const cover = $('#cover');
+      const main = $('#mainContent');
+      if (cover && !cover.classList.contains('closed')) {
+        cover.classList.add('opening-anim');
+        setTimeout(() => {
+          cover.classList.add('closed');
+          cover.classList.remove('opening-anim');
+          document.body.classList.remove('no-scroll');
+          if (main) {
+            main.classList.add('visible');
+            requestAnimationFrame(() => requestAnimationFrame(() => main.classList.add('reveal-active')));
+          }
+          observeRevealItems();
+          startBottomWishBubbleTicker();
+          attemptAutoplayMusic(true);
+
+          ['#sharedSectionBackground', '#heroVideo'].forEach(sel => {
+            const vid = $(sel);
+            if (vid) {
+              if (vid.readyState === 0) {
+                try { vid.load(); } catch (e) {}
+              }
+              vid.play().catch(() => {});
+            }
+          });
+          syncAllVideoPlayback();
+        }, 180);
+      }
+    }
+
+    function initGuestNameFromUrl() {
+      const params = new URLSearchParams(window.location.search);
+      const guest = (params.get('to') || '').trim();
+      if (guest && $('#guestName')) {
+        $('#guestName').textContent = guest;
+      }
+    }
+
+    function observeRevealItems() {
+      const items = document.querySelectorAll('.reveal-item');
+      if (!('IntersectionObserver' in window)) {
+        items.forEach(el => el.classList.add('is-shown'));
+        return;
+      }
+      const obs = new IntersectionObserver(entries => {
+        entries.forEach(entry => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-shown');
+            obs.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.04, rootMargin: '120px 0px' });
+      items.forEach(el => obs.observe(el));
+    }
+
+    // Wishes slideshow & list
+    let wishSlideIndex = 0;
+    let wishAutoTimer = null;
+
+    function createWishCardElement(item) {
+      const div = document.createElement('div');
+      div.className = 'wish-item';
+      div.innerHTML = `
+        <div class="wish-header-row">
+          <strong>${escapeHTML(item.name)}</strong>
+          ${item.timeOnly ? `<span class="wish-time">${escapeHTML(item.timeOnly)}</span>` : ''}
+        </div>
+        <p>${escapeHTML(item.message)}</p>
+      `;
+      return div;
+    }
+
+    function scrollWishSlideTo(index, smooth = true) {
+      const track = $('#wishesSlideshowTrack');
+      if (!track || !track.children.length) return;
+      const total = track.children.length;
+      wishSlideIndex = ((index % total) + total) % total;
+      const targetCard = track.children[wishSlideIndex];
+      if (!targetCard) return;
+      track.classList.add('sliding-left');
+      track.scrollTo({
+        left: targetCard.offsetLeft - track.offsetLeft,
+        behavior: smooth ? 'smooth' : 'auto'
+      });
+      setTimeout(() => track.classList.remove('sliding-left'), 220);
+    }
+
+    function startWishSlideshowTimer() {
+      clearInterval(wishAutoTimer);
+      wishAutoTimer = setInterval(() => {
+        const track = $('#wishesSlideshowTrack');
+        if (!track || track.children.length <= 1) return;
+        scrollWishSlideTo(wishSlideIndex + 1, true);
+      }, 2400);
+    }
+
+    function renderWishesList() {
+      const track = $('#wishesSlideshowTrack');
+      const fullList = $('#wishesList');
+      const toggleBtn = $('#showAllWishes');
+      if (!track || !fullList) return;
+
+      track.innerHTML = '';
+      fullList.innerHTML = '';
+
+      allWishesData.forEach(item => {
+        track.appendChild(createWishCardElement(item));
+        fullList.appendChild(createWishCardElement(item));
+      });
+
+      wishSlideIndex = 0;
+      track.scrollLeft = 0;
+      startWishSlideshowTimer();
+
+      if (toggleBtn) {
+        toggleBtn.hidden = allWishesData.length <= 1;
+        toggleBtn.textContent = fullList.classList.contains('show-all')
+          ? 'Sembunyikan daftar ↑'
+          : 'Lihat selengkapnya ↓';
+      }
+    }
+
+    // Firebase Realtime Database khusus untuk ucapan yang dikirim
+    function parseRemoteWishes(data) {
+      const list = [];
+      if (data && typeof data === 'object') {
+        Object.entries(data).forEach(([key, val]) => {
+          if (val && val.name && val.message) {
+            list.push({
+              id: key,
+              name: String(val.name),
+              message: String(val.message),
+              timeOnly: val.timeOnly ? String(val.timeOnly) : '',
+              createdAt: val.createdAt ? String(val.createdAt) : ''
+            });
+          }
+        });
+      }
+      list.sort((a, b) => (b.createdAt || '').localeCompare(a.createdAt || ''));
+      allWishesData = list.length ? list : [...INITIAL_WISHES];
+      wishBubbleIndex = 0;
+      renderWishesList();
+      if (isInvitationOpened && !isWishBubbleClosedByUser && allWishesData.length) {
+        updateWishBubbleContent(allWishesData[0].name, allWishesData[0].message, false);
+      }
+    }
+
+    async function loadWishesFromFirebase() {
+      try {
+        const res = await fetch(`${WISHES_FIREBASE_DB_URL}/weddingWishes.json?t=${Date.now()}`, { cache: 'no-store' });
+        if (!res.ok) return;
+        const data = await res.json();
+        parseRemoteWishes(data);
+      } catch (err) {}
+    }
+
+    async function saveWishToFirebase(name, message, timeOnly, createdAt) {
+      const res = await fetch(`${WISHES_FIREBASE_DB_URL}/weddingWishes.json`, {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ name, message, timeOnly, createdAt })
+      });
+      if (!res.ok) throw new Error('Gagal menyimpan ucapan ke Firebase');
+      const result = await res.json();
+      return result.name || `fb_${Date.now()}`;
+    }
+
+    function startWishesRealtimeStream() {
+      if (typeof EventSource === 'undefined') return;
+      try {
+        const es = new EventSource(`${WISHES_FIREBASE_DB_URL}/weddingWishes.json`);
+        es.addEventListener('put', () => {
+          loadWishesFromFirebase();
+        });
+        es.addEventListener('patch', () => {
+          loadWishesFromFirebase();
+        });
+      } catch (err) {}
+    }
+
+    $('#wishSlidePrev')?.addEventListener('click', () => {
+      scrollWishSlideTo(wishSlideIndex - 1, true);
+      startWishSlideshowTimer();
+    });
+    $('#wishSlideNext')?.addEventListener('click', () => {
+      scrollWishSlideTo(wishSlideIndex + 1, true);
+      startWishSlideshowTimer();
+    });
+    $('#wishesSlideshowTrack')?.addEventListener('touchstart', () => clearInterval(wishAutoTimer), { passive: true });
+    $('#wishesSlideshowTrack')?.addEventListener('touchend', () => startWishSlideshowTimer(), { passive: true });
+
+    $('#showAllWishes')?.addEventListener('click', () => {
+      const fullList = $('#wishesList');
+      const slideBox = $('#wishesSlideshowBox');
+      const btn = $('#showAllWishes');
+      if (!fullList || !btn) return;
+      const expanded = fullList.classList.toggle('show-all');
+      if (slideBox) slideBox.style.display = expanded ? 'none' : '';
+      btn.textContent = expanded ? 'Sembunyikan daftar ↑' : 'Lihat selengkapnya ↓';
+    });
+
+    // Copy & Lightbox
+    document.addEventListener('click', e => {
+      const copyBtn = e.target.closest('[data-copy]');
+      if (copyBtn) {
+        copyText(copyBtn.dataset.copy).then(() => showToast('Disalin ke clipboard ✓'));
+        return;
+      }
+      const imgTrigger = e.target.closest('img.story-lightbox-trigger, .gallery-item img');
+      if (imgTrigger && imgTrigger.getAttribute('src')) {
+        openLightboxBySrc(imgTrigger.getAttribute('src'));
+      }
+    });
+
+    $('#copyAddress')?.addEventListener('click', () => {
+      copyText(`${INVITATION_INFO.giftRecipient} — ${INVITATION_INFO.giftAddress}`).then(() => {
+        showToast('Alamat pengiriman disalin ✓');
+      });
+    });
+
+    let currentLightboxIndex = 0;
+    function openLightboxBySrc(src) {
+      const items = getLightboxItems();
+      if (!items.length) return;
+      const idx = items.findIndex(it => it.src === src);
+      currentLightboxIndex = idx >= 0 ? idx : 0;
+      updateLightboxImage();
+      $('#lightbox')?.classList.add('active');
+    }
+    function updateLightboxImage() {
+      const items = getLightboxItems();
+      if (!items.length) return;
+      currentLightboxIndex = ((currentLightboxIndex % items.length) + items.length) % items.length;
+      const lbImg = $('#lightboxImage');
+      if (lbImg) {
+        lbImg.src = items[currentLightboxIndex].src;
+        lbImg.alt = items[currentLightboxIndex].alt;
+      }
+    }
+    $('#closeLightbox')?.addEventListener('click', () => $('#lightbox')?.classList.remove('active'));
+    $('#lightboxPrev')?.addEventListener('click', () => { currentLightboxIndex--; updateLightboxImage(); });
+    $('#lightboxNext')?.addEventListener('click', () => { currentLightboxIndex++; updateLightboxImage(); });
+    $('#lightbox')?.addEventListener('click', e => {
+      if (e.target.id === 'lightbox') $('#lightbox')?.classList.remove('active');
+    });
+
+    // Auto-type saat konfirmasi kehadiran RSVP
+    let rsvpTypeTimer = null;
+    function buildRsvpPreviewText() {
+      const nameVal = ($('#rsvpName')?.value || '').trim() || 'Tamu Undangan';
+      const attendanceVal = $('#rsvpAttendance')?.value || '';
+      const guestsVal = $('#rsvpGuests')?.value || '1';
+
+      if (attendanceVal === 'Hadir') {
+        return `Halo ${INVITATION_INFO.groomShort} & ${INVITATION_INFO.brideShort}, ${nameVal} insyaAllah hadir (${guestsVal} orang).`;
+      }
+      if (attendanceVal === 'Tidak hadir') {
+        return `Halo ${INVITATION_INFO.groomShort} & ${INVITATION_INFO.brideShort}, ${nameVal} mohon maaf belum bisa hadir.`;
+      }
+      return `Halo ${INVITATION_INFO.groomShort} & ${INVITATION_INFO.brideShort}, ${nameVal} siap konfirmasi kehadiran (${guestsVal} orang).`;
+    }
+
+    function runRsvpAutoType(customText) {
+      const targetEl = $('#rsvpAutoTypeText');
+      if (!targetEl) return;
+      clearInterval(rsvpTypeTimer);
+      const fullStr = customText || buildRsvpPreviewText();
+      targetEl.textContent = '';
+      let idx = 0;
+
+      rsvpTypeTimer = setInterval(() => {
+        if (idx >= fullStr.length) {
+          clearInterval(rsvpTypeTimer);
+          return;
+        }
+        targetEl.textContent += fullStr.charAt(idx);
+        idx++;
+      }, 26);
+    }
+
+    $('#rsvpName')?.addEventListener('input', () => runRsvpAutoType());
+    $('#rsvpAttendance')?.addEventListener('change', () => runRsvpAutoType());
+    $('#rsvpGuests')?.addEventListener('change', () => runRsvpAutoType());
+
+    // RSVP WhatsApp + auto-type saat konfirmasi kehadiran
+    $('#rsvpForm')?.addEventListener('submit', e => {
+      e.preventDefault();
+      const name = $('#rsvpName')?.value.trim() || '';
+      const attendance = $('#rsvpAttendance')?.value || '';
+      const guests = $('#rsvpGuests')?.value || '1';
+      if (!name || !attendance) return;
+
+      const replyLine = attendance === 'Hadir'
+        ? `Konfirmasi tercatat: ${name} insyaAllah hadir (${guests} orang) ✓`
+        : `Konfirmasi tercatat: ${name} mohon maaf belum bisa hadir ✓`;
+
+      runRsvpAutoType(replyLine);
+      if ($('#rsvpStatus')) $('#rsvpStatus').textContent = 'Mengarahkan ke WhatsApp...';
+
+      const text = encodeURIComponent(
+        `Halo ${INVITATION_INFO.groomShort} & ${INVITATION_INFO.brideShort}, saya *${name}* ingin konfirmasi RSVP: *${attendance}* (${guests} orang).`
+      );
+      window.open(`https://wa.me/${INVITATION_INFO.waNumber}?text=${text}`, '_blank', 'noopener');
+    });
+
+    // Notifikasi balasan di tengah layar saat kirim ucapan dengan ikonik & nama bisa di-X
+    function openWishThanksCenterModal(senderName, wishMessage) {
+      const modal = $('#wishThanksCenterModal');
+      if (!modal) return;
+      $('#wishThanksSenderName').textContent = senderName || 'Tamu Undangan';
+      $('#wishThanksReplyText').textContent = `Terima kasih atas doa & ucapan hangatnya untuk ${INVITATION_INFO.groomShort} & ${INVITATION_INFO.brideShort}. Semoga kebaikan selalu menyertai Anda.`;
+      const quoteEl = $('#wishThanksQuotePreview');
+      if (quoteEl) {
+        quoteEl.textContent = wishMessage ? `“${wishMessage}”` : '';
+        quoteEl.style.display = wishMessage ? '' : 'none';
+      }
+      modal.classList.add('active');
+    }
+    function closeWishThanksCenterModal() {
+      $('#wishThanksCenterModal')?.classList.remove('active');
+    }
+    $('#wishThanksCloseBtn')?.addEventListener('click', closeWishThanksCenterModal);
+    $('#wishThanksCenterModal')?.addEventListener('click', e => {
+      if (e.target.id === 'wishThanksCenterModal') closeWishThanksCenterModal();
+    });
+
+    // Bubble notifikasi ucapan memanjang center di paling bawah + tombol X (tampil setelah klik Buka Undangan)
+    let wishBubbleInterval = null;
+    let wishBubbleIndex = 0;
+    let isWishBubbleClosedByUser = false;
+
+    function updateWishBubbleContent(name, message, animateSwap = true) {
+      const bubble = $('#wishSentBubble');
+      if (!bubble || !isInvitationOpened || isWishBubbleClosedByUser) return;
+      if (animateSwap) {
+        bubble.classList.add('is-swapping');
+        setTimeout(() => {
+          $('#wishBubbleName').textContent = name;
+          $('#wishBubbleMessage').textContent = message;
+          bubble.classList.remove('is-swapping');
+          bubble.classList.add('is-visible');
+        }, 120);
+      } else {
+        $('#wishBubbleName').textContent = name;
+        $('#wishBubbleMessage').textContent = message;
+        bubble.classList.add('is-visible');
+      }
+    }
+
+    function showWishBubble(name, message) {
+      isWishBubbleClosedByUser = false;
+      if (!isInvitationOpened) return;
+      updateWishBubbleContent(name, message, true);
+      startBottomWishBubbleTicker();
+    }
+
+    function startBottomWishBubbleTicker() {
+      clearInterval(wishBubbleInterval);
+      if (!isInvitationOpened || isWishBubbleClosedByUser || !allWishesData.length) return;
+      const first = allWishesData[wishBubbleIndex % allWishesData.length];
+      if (first) updateWishBubbleContent(first.name, first.message, false);
+
+      wishBubbleInterval = setInterval(() => {
+        if (!isInvitationOpened || isWishBubbleClosedByUser || !allWishesData.length) {
+          clearInterval(wishBubbleInterval);
+          return;
+        }
+        wishBubbleIndex = (wishBubbleIndex + 1) % allWishesData.length;
+        const item = allWishesData[wishBubbleIndex];
+        if (item) updateWishBubbleContent(item.name, item.message, true);
+      }, 4500);
+    }
+
+    $('#wishBubbleClose')?.addEventListener('click', () => {
+      isWishBubbleClosedByUser = true;
+      clearInterval(wishBubbleInterval);
+      $('#wishSentBubble')?.classList.remove('is-visible');
+    });
+
+    // Kirim ucapan ke Firebase + notifikasi balasan di tengah layar
+    $('#wishForm')?.addEventListener('submit', async e => {
+      e.preventDefault();
+      const nameInput = $('#wishName');
+      const msgInput = $('#wishMessage');
+      const statusEl = $('#wishStatus');
+      const submitBtn = e.currentTarget.querySelector('button[type="submit"]');
+      const name = nameInput?.value.trim() || '';
+      const message = msgInput?.value.trim() || '';
+      if (!name || !message) return;
+
+      const now = new Date();
+      const timeOnly = formatTimeOnly(now);
+      const createdAt = now.toISOString();
+
+      if (statusEl) statusEl.textContent = 'Mengirim ucapan...';
+      if (submitBtn) submitBtn.disabled = true;
+
+      try {
+        const wishId = await saveWishToFirebase(name, message, timeOnly, createdAt);
+        const newWish = { id: wishId, name, message, timeOnly, createdAt };
+        allWishesData = [newWish, ...allWishesData.filter(w => !w.id.startsWith('w_'))];
+        wishBubbleIndex = 0;
+        renderWishesList();
+
+        if (nameInput) nameInput.value = '';
+        if (msgInput) msgInput.value = '';
+        if (statusEl) statusEl.textContent = 'Ucapan & doa terkirim ✓';
+
+        showWishBubble(name, message);
+        openWishThanksCenterModal(name, message);
+      } catch (err) {
+        if (statusEl) statusEl.textContent = 'Gagal mengirim ucapan ke server. Coba lagi.';
+        showToast('Gagal mengirim ucapan. Periksa koneksi.');
+      } finally {
+        if (submitBtn) submitBtn.disabled = false;
+      }
+    });
+
+    // Autoplay musik latar + Web Audio API fallback melody + tombol kontrol
+    let userManuallyPausedMusic = false;
+    let hasUserInteractedForAudio = false;
+    let synthAudioCtx = null;
+    let synthMasterGain = null;
+    let synthLoopTimer = null;
+    let isSynthPlaying = false;
+    let synthStepIndex = 0;
+
+    const WEDDING_MELODY_NOTES = [
+      261.63, 329.63, 392.00, 493.88,
+      440.00, 392.00, 329.63, 293.66,
+      261.63, 329.63, 392.00, 523.25,
+      493.88, 440.00, 392.00, 329.63
+    ];
+
+    function isMusicPlayingNow() {
+      const audioEl = $('#weddingMusic');
+      const hasCustomAudio = Boolean(audioEl && audioEl.getAttribute('src'));
+      if (hasCustomAudio) {
+        return Boolean(audioEl && !audioEl.paused && !audioEl.ended);
+      }
+      return isSynthPlaying;
+    }
+
+    function updateMusicToggleVisual(playing) {
+      const btn = $('#musicToggle');
+      if (!btn) return;
+      btn.classList.toggle('playing', Boolean(playing));
+      btn.classList.toggle('is-playing', Boolean(playing));
+      btn.classList.toggle('is-paused', !playing);
+      btn.setAttribute('aria-label', playing ? 'Jeda musik latar' : 'Putar musik latar');
+      btn.setAttribute('title', playing ? 'Musik Aktif (Klik untuk Jeda)' : 'Musik Dijeda (Klik untuk Putar)');
+    }
+
+    function ensureSynthContext() {
+      const AudioCtx = window.AudioContext || window.webkitAudioContext;
+      if (!AudioCtx) return null;
+      if (!synthAudioCtx) {
+        synthAudioCtx = new AudioCtx();
+        synthMasterGain = synthAudioCtx.createGain();
+        synthMasterGain.gain.setValueAtTime(0.065, synthAudioCtx.currentTime);
+        synthMasterGain.connect(synthAudioCtx.destination);
+      }
+      if (synthAudioCtx.state === 'suspended') {
+        synthAudioCtx.resume().catch(() => {});
+      }
+      return synthAudioCtx;
+    }
+
+    function playSingleSoftNote(freq, durationSec = 1.15) {
+      const ctx = ensureSynthContext();
+      if (!ctx || !synthMasterGain || !isSynthPlaying) return;
+      const now = ctx.currentTime;
+
+      const osc = ctx.createOscillator();
+      const overtone = ctx.createOscillator();
+      const noteGain = ctx.createGain();
+      const overtoneGain = ctx.createGain();
+
+      osc.type = 'sine';
+      osc.frequency.setValueAtTime(freq, now);
+
+      overtone.type = 'triangle';
+      overtone.frequency.setValueAtTime(freq * 2, now);
+
+      noteGain.gain.setValueAtTime(0.0001, now);
+      noteGain.gain.exponentialRampToValueAtTime(0.45, now + 0.08);
+      noteGain.gain.exponentialRampToValueAtTime(0.0008, now + durationSec);
+
+      overtoneGain.gain.setValueAtTime(0.0001, now);
+      overtoneGain.gain.exponentialRampToValueAtTime(0.08, now + 0.05);
+      overtoneGain.gain.exponentialRampToValueAtTime(0.0001, now + durationSec * 0.7);
+
+      osc.connect(noteGain);
+      overtone.connect(overtoneGain);
+      noteGain.connect(synthMasterGain);
+      overtoneGain.connect(synthMasterGain);
+
+      osc.start(now);
+      overtone.start(now);
+      osc.stop(now + durationSec + 0.05);
+      overtone.stop(now + durationSec + 0.05);
+    }
+
+    function startSynthMelody() {
+      const ctx = ensureSynthContext();
+      if (!ctx) return false;
+      clearInterval(synthLoopTimer);
+      isSynthPlaying = true;
+      updateMusicToggleVisual(true);
+
+      const stepNote = () => {
+        if (!isSynthPlaying || userManuallyPausedMusic) return;
+        const freq = WEDDING_MELODY_NOTES[synthStepIndex % WEDDING_MELODY_NOTES.length];
+        synthStepIndex++;
+        playSingleSoftNote(freq, 1.25);
+      };
+
+      stepNote();
+      synthLoopTimer = setInterval(stepNote, 620);
+      return true;
+    }
+
+    function stopSynthMelody() {
+      isSynthPlaying = false;
+      clearInterval(synthLoopTimer);
+      synthLoopTimer = null;
+      if (synthAudioCtx && synthMasterGain) {
+        try {
+          synthMasterGain.gain.setTargetAtTime(0.0001, synthAudioCtx.currentTime, 0.04);
+        } catch (e) {}
+      }
+    }
+
+    async function attemptAutoplayMusic(forceStart = false) {
+      if (userManuallyPausedMusic && !forceStart) {
+        updateMusicToggleVisual(false);
+        return false;
+      }
+
+      const audioEl = $('#weddingMusic');
+      const customSrc = audioEl?.getAttribute('src') || '';
+
+      if (customSrc) {
+        stopSynthMelody();
+        if (!audioEl) return false;
+        audioEl.loop = true;
+        try {
+          await audioEl.play();
+          userManuallyPausedMusic = false;
+          updateMusicToggleVisual(true);
+          return true;
+        } catch (err) {
+          if (audioEl.error && (forceStart || hasUserInteractedForAudio)) {
+            const started = startSynthMelody();
+            updateMusicToggleVisual(started);
+            return started;
+          }
+          updateMusicToggleVisual(false);
+          return false;
+        }
+      }
+
+      if (forceStart || hasUserInteractedForAudio) {
+        const started = startSynthMelody();
+        if (started && synthAudioCtx && synthMasterGain) {
+          try {
+            synthMasterGain.gain.setTargetAtTime(0.065, synthAudioCtx.currentTime, 0.08);
+          } catch (e) {}
+        }
+        updateMusicToggleVisual(started);
+        return started;
+      }
+
+      updateMusicToggleVisual(false);
+      return false;
+    }
+
+    function unlockAutoplayOnFirstGesture() {
+      const unlockHandler = (ev) => {
+        if (ev && ev.target && ev.target.closest('#musicToggle')) return;
+        hasUserInteractedForAudio = true;
+        if (!userManuallyPausedMusic && !isMusicPlayingNow()) {
+          attemptAutoplayMusic(true);
+        }
+      };
+
+      ['pointerdown', 'touchstart', 'keydown', 'click'].forEach(evtName => {
+        document.addEventListener(evtName, unlockHandler, { passive: true });
+      });
+    }
+
+    $('#musicToggle')?.addEventListener('click', async (e) => {
+      e.stopPropagation();
+      hasUserInteractedForAudio = true;
+      const audioEl = $('#weddingMusic');
+      const customSrc = audioEl?.getAttribute('src') || '';
+
+      if (isMusicPlayingNow()) {
+        userManuallyPausedMusic = true;
+        if (customSrc && audioEl) audioEl.pause();
+        stopSynthMelody();
+        updateMusicToggleVisual(false);
+        showToast('Musik latar dijeda');
+      } else {
+        userManuallyPausedMusic = false;
+        if (customSrc && audioEl) {
+          try {
+            await audioEl.play();
+            updateMusicToggleVisual(true);
+            showToast('Musik latar diputar ♪');
+            return;
+          } catch (err) {
+            showToast('Ketuk kembali untuk memutar audio');
+          }
+        }
+        const ok = startSynthMelody();
+        if (ok && synthAudioCtx && synthMasterGain) {
+          try {
+            synthMasterGain.gain.setTargetAtTime(0.065, synthAudioCtx.currentTime, 0.08);
+          } catch (e) {}
+        }
+        updateMusicToggleVisual(ok);
+        if (ok) showToast('Melodi latar diputar ♪');
+      }
+    });
+
+    $('#weddingMusic')?.addEventListener('play', () => updateMusicToggleVisual(true));
+    $('#weddingMusic')?.addEventListener('pause', () => {
+      if (!isSynthPlaying) updateMusicToggleVisual(false);
+    });
+
+    // Scroll & Back-to-top
+    function updateBackTop() {
+      const topVal = window.scrollY;
+      $('#backTop')?.classList.toggle('show', topVal > 280);
+      syncAllVideoPlayback();
+    }
+    window.addEventListener('scroll', updateBackTop, { passive: true });
+    document.addEventListener('visibilitychange', syncAllVideoPlayback);
+
+    $('#backTop')?.addEventListener('click', () => {
+      window.scrollTo({ top: 0, behavior: 'smooth' });
+    });
+
+    document.addEventListener('DOMContentLoaded', () => {
+      initAmbientLoveStars();
+      initGuestNameFromUrl();
+      initStaticAssets();
+      renderBankGrid();
+      renderGalleryGrid();
+      renderWishesList();
+      runRsvpAutoType();
+      updateCountdown();
+      setInterval(updateCountdown, 1000);
+      unlockAutoplayOnFirstGesture();
+      attemptAutoplayMusic(false);
+      loadWishesFromFirebase();
+      startWishesRealtimeStream();
+    });
+  </script>
+</body>
+</html>
